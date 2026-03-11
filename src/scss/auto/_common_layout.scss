@@ -1,0 +1,309 @@
+@use "../base/index" as *;
+
+// html body main 不要用 overflow:hidden，position:sticky 會有衝突，導致 sticky 失效
+html {
+    scroll-padding-top: getVW(100, "mb");
+    @include media-breakpoint-up("md") {
+        scroll-padding-top: getVW(100, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        scroll-padding-top: 100px;
+    }
+}
+body {
+    font-family:
+        "Microsoft JhengHei", Arial, "PingFang TC", "Heiti TC", "LantingHei TC", "Microsoft YaHei",
+        微軟正黑體, sans-serif;
+    color: $color_black_001E3C;
+}
+main {
+    position: relative;
+}
+section {
+    position: relative;
+    padding: getVW(40, "mb") 0;
+    @include media-breakpoint-up("md") {
+        padding: getVW(100, "pc") 0;
+    }
+    @include media-breakpoint-up("lg") {
+        padding: 100px 0;
+    }
+}
+.container {
+    position: relative;
+    width: 100%;
+    padding: 0px getVW(20, "mb");
+
+    @include media-breakpoint-up("md") {
+        width: 90%;
+        margin: 0 auto;
+        padding: 0px getVW(40, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        width: 1620px;
+        padding: 0px 40px;
+    }
+}
+.hero-section {
+    height: getVW(600, "mb");
+    padding: getVW(100, "mb") 0 0 0;
+    display: flex;
+    align-items: start;
+    // z-index: -1;
+    top: 0px;
+    color: $color_black_001E3C;
+    overflow: hidden;
+
+    @include media-breakpoint-up("md") {
+        padding: getVW(180, "pc") 0 0 0;
+        height: getVW(1000, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        padding: 180px 0 0 0;
+        height: 1000px;
+    }
+    h1 {
+        line-height: 1.4;
+        font-size: getVW(38, "mb");
+        font-weight: bold;
+        @include media-breakpoint-up("md") {
+            font-size: getVW(92, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 92px;
+        }
+    }
+}
+
+.bg-image-floor-1 {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-image: url("../../assets/images/index/index_kv_bg_floor.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.body-bg-image-floor-1 {
+    background-image: url("../../assets/images/index/index_kv_bg_floor.png");
+    background-size: cover;
+    // background-repeat: no-repeat;
+    background-position: top left;
+    @include media-breakpoint-up("md") {
+        background-image: url("../../assets/images/index/index_kv_bg_floor.png");
+        background-size: contain;
+        background-position: center;
+    }
+}
+
+.body-bg-color-F5FAFF {
+    background-color: $color_gray_F5FAFF;
+}
+
+.break-line-mb {
+    display: block;
+    @include media-breakpoint-up("md") {
+        display: none;
+    }
+}
+.break-line-pc {
+    display: none;
+    @include media-breakpoint-up("md") {
+        display: block;
+    }
+}
+
+.color-006EDC {
+    color: $color_blue_006EDC;
+}
+.mb-0 {
+    margin-bottom: 0;
+}
+.mb-40 {
+    margin-bottom: getVW(40, "mb");
+    @include media-breakpoint-up("md") {
+        margin-bottom: getVW(40, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        margin-bottom: 40px;
+    }
+}
+
+@property --gradient-angle {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 0deg;
+}
+
+@keyframes button-hover {
+    0% {
+        --gradient-angle: 0deg;
+    }
+    100% {
+        --gradient-angle: 360deg;
+    }
+}
+
+.button {
+    min-width: getVW(120, "mb");
+    padding: getVW(8, "mb") getVW(16, "mb");
+    position: relative;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: getVW(4, "mb");
+    border-radius: getVW(6, "mb");
+    border: none;
+    background-color: $color_blue_006EDC;
+    cursor: pointer;
+    overflow: hidden;
+
+    @include media-breakpoint-up("md") {
+        min-width: getVW(154, "pc");
+        padding: getVW(12, "pc") getVW(16, "pc");
+        gap: getVW(10, "pc");
+        border-radius: getVW(8, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        min-width: 154px;
+        padding: 12px 16px;
+        gap: 10px;
+        border-radius: 8px;
+    }
+    .button-text {
+        position: relative;
+        color: $color_white_FFF;
+        line-height: 1.4;
+        font-size: getVW(16, "mb");
+        z-index: 1;
+        @include media-breakpoint-up("md") {
+            font-size: getVW(24, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 24px;
+        }
+    }
+    svg {
+        width: getVW(18, "mb");
+        height: getVW(18, "mb");
+        position: relative;
+        stroke: $color_white_FFF;
+        z-index: 1;
+        @include media-breakpoint-up("md") {
+            width: getVW(24, "pc");
+            height: getVW(24, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 24px;
+            height: 24px;
+        }
+    }
+
+    &:before {
+        content: "";
+        width: 0%;
+        height: 100%;
+        display: block;
+        position: absolute;
+        top: 0%;
+        left: 0%;
+        background-color: $color_blue_004196;
+        transition: width 0.3s ease-in-out;
+    }
+    &:hover:before {
+        width: 100%;
+    }
+    &:after {
+        content: "";
+        width: calc(100% - 4px);
+        height: calc(100% - 4px);
+        border-radius: getVW(6, "mb");
+        padding: 2px;
+        display: block;
+        position: absolute;
+        top: 0%;
+        left: 0%;
+        opacity: 0;
+        background: conic-gradient(
+            from var(--gradient-angle),
+            rgba(255, 255, 255, 0) 0deg,
+            rgba(255, 255, 255, 0) 120deg,
+            #78fad2 120deg,
+            #78fad2 300deg,
+            rgba(255, 255, 255, 0) 300deg,
+            rgba(255, 255, 255, 0) 360deg
+        );
+        mask:
+            conic-gradient(#000 0 0) content-box exclude,
+            conic-gradient(#000 0 0);
+        transition: opacity 0.3s;
+        @include media-breakpoint-up("md") {
+            border-radius: getVW(8, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            border-radius: 8px;
+        }
+    }
+    &:hover:after {
+        opacity: 1;
+        animation: button-hover 0.8s linear;
+    }
+    .button-full-border {
+        width: 100%;
+        height: 100%;
+        border-radius: getVW(6, "mb");
+        padding: 2px;
+        display: block;
+        position: absolute;
+        top: 0%;
+        left: 0%;
+        opacity: 0;
+        background: #78fad2;
+        mask:
+            conic-gradient(#000 0 0) content-box exclude,
+            conic-gradient(#000 0 0);
+        transition: opacity 0.3s 0.4s;
+        @include media-breakpoint-up("md") {
+            border-radius: getVW(8, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            border-radius: 8px;
+        }
+    }
+    &:hover .button-full-border {
+        opacity: 1;
+    }
+}
+
+%icon-base-config {
+    width: getVW(24, "mb");
+    height: getVW(24, "mb");
+    @include media-breakpoint-up("md") {
+        width: getVW(24, "pc");
+        height: getVW(24, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+.arrow-down-icon,
+.close-icon,
+.phone-icon,
+.clock-icon,
+.mail-icon,
+.location-icon,
+.flash-icon,
+.arrow-long-right-icon,
+.arrow-short-left-icon,
+.arrow-short-right-icon,
+.search-icon,
+.menu-icon {
+    @extend %icon-base-config;
+}

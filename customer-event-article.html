@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="src/css/swiper.css" />
+        <link rel="stylesheet" href="src/css/customer-event-article.css" />
+    </head>
+    <body class="body-bg-color-F5FAFF">
+        <header class="header">
+            <div class="header-content">
+                <a class="header-logo" href="index.html">
+                    <img
+                        class="header-logo-img"
+                        src="assets/images/common/logo_openhub.png"
+                        alt="openHub"
+                    />
+                    <span class="header-logo-text">全方位出行漫遊</span>
+                </a>
+                <button type="button" class="header-hamburger">
+                    <span></span>
+                </button>
+                <nav class="header-nav">
+                    <ul>
+                        <li>
+                            <a class="header-nav-link" href="charge.html">充電</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="car-wash.html">洗車</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="integration.html">串接架構</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="serve-map.html">服務地圖</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link header-more-link active" href="#"
+                                >用戶專區
+                                <svg
+                                    class="arrow-down-icon"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M5 8.75958L10.5481 14.6159C11.3369 15.4486 12.663 15.4486 13.4519 14.6159L19 8.75958"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                    />
+                                </svg>
+                            </a>
+                            <ul>
+                                <li>
+                                    <a class="header-nav-link active" href="customer-event.html"
+                                        >活動資訊</a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="header-nav-link" href="customer-faq.html">常見問題</a>
+                                </li>
+                                <li>
+                                    <a class="header-nav-link" href="customer-news.html"
+                                        >相關新聞</a
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="about.html">關於我們</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="contact.html">聯絡我們</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <nav class="mobile-nav">
+            <svg
+                class="close-icon"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <rect
+                    x="6.87354"
+                    y="5.81281"
+                    width="16"
+                    height="1.5"
+                    rx="0.75"
+                    transform="rotate(45 6.87354 5.81281)"
+                />
+                <rect
+                    x="5.81299"
+                    y="17.1265"
+                    width="16"
+                    height="1.5"
+                    rx="0.75"
+                    transform="rotate(-45 5.81299 17.1265)"
+                />
+            </svg>
+            <ul>
+                <li>
+                    <a class="mobile-nav-link" href="charge.html">充電</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="car-wash.html">洗車</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="integration.html">串接架構</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="serve-map.html">服務地圖</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link mobile-more-link" href="#"
+                        >用戶專區
+                        <svg
+                            class="arrow-down-icon"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M5 8.75958L10.5481 14.6159C11.3369 15.4486 12.663 15.4486 13.4519 14.6159L19 8.75958"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                            />
+                        </svg>
+                    </a>
+                    <ul>
+                        <li>
+                            <a class="mobile-nav-link active" href="customer-event.html"
+                                >活動資訊</a
+                            >
+                        </li>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-faq.html">常見問題</a>
+                        </li>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-news.html">相關新聞</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="about.html">關於我們</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="contact.html">聯絡我們</a>
+                </li>
+            </ul>
+        </nav>
+        <main>
+            <section class="event-article-section">
+                <div class="container">
+                    <!-- 麵包屑 -->
+                    <nav class="breadcrumb" aria-label="breadcrumb">
+                        <ol class="breadcrumb-list">
+                            <li class="breadcrumb-item">
+                                <a href="index.html">首頁</a>
+                            </li>
+                            <li class="breadcrumb-item">
+                                <a href="customer-event.html">活動資訊</a>
+                            </li>
+                            <li class="breadcrumb-item breadcrumb-current" aria-current="page">
+                                【My TOYOTA APP 全新洗車服務上線 好禮二重送！】
+                            </li>
+                        </ol>
+                    </nav>
+
+                    <article class="event-article">
+                        <!-- 文章標頭 -->
+                        <header class="event-article-header">
+                            <h1 class="event-article-title">
+                                My TOYOTA APP 全新洗車服務上線 好禮二重送！
+                            </h1>
+                            <div class="event-article-meta">
+                                <div class="event-article-date">
+                                    <svg
+                                        class="calendar-icon"
+                                        width="24"
+                                        height="24"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M16.8002 13.2H13.2002C12.5402 13.2 12.0002 13.74 12.0002 14.4L12.0002 18C12.0002 18.66 12.5402 19.2 13.2002 19.2H16.8002C17.4602 19.2 18.0002 18.66 18.0002 18V14.4C18.0002 13.74 17.4602 13.2 16.8002 13.2ZM16.8002 1.2V2.4L7.2002 2.4V1.2C7.2002 0.54 6.6602 0 6.0002 0C5.3402 0 4.8002 0.54 4.8002 1.2V2.4H3.6002C2.2682 2.4 1.2122 3.48 1.2122 4.8L1.2002 21.6C1.2002 22.92 2.2682 24 3.6002 24L20.4002 24C21.7202 24 22.8002 22.92 22.8002 21.6L22.8002 4.8C22.8002 3.48 21.7202 2.4 20.4002 2.4H19.2002V1.2C19.2002 0.54 18.6602 0 18.0002 0C17.3402 0 16.8002 0.54 16.8002 1.2ZM19.2002 21.6L4.8002 21.6C4.1402 21.6 3.6002 21.06 3.6002 20.4L3.6002 8.4L20.4002 8.4L20.4002 20.4C20.4002 21.06 19.8602 21.6 19.2002 21.6Z"
+                                            fill="#283764"
+                                            fill-opacity="0.9"
+                                        />
+                                    </svg>
+                                    <time datetime="2026-01-01">2026/01/01</time>
+                                </div>
+                            </div>
+                        </header>
+
+                        <!-- 文章內容 -->
+                        <div class="event-article-body">
+                            <!-- Banner 圖片 -->
+                            <div class="event-article-banner">
+                                <img
+                                    src="assets/images/customer-event-article/customer-event-article_01.png"
+                                    alt="My TOYOTA APP 全新洗車服務上線 好禮二重送！"
+                                />
+                            </div>
+
+                            <section class="event-article-content-section">
+                                <h2 class="event-article-section-title">活動辦法：</h2>
+                                <ol class="event-article-ol">
+                                    <li>活動期間：即日起至2025年12月31日。</li>
+                                    <li>活動對象：My Toyota APP 用戶（下稱用戶）</li>
+                                    <li>
+                                        活動期間內，首次於本活動期間至2025年12月31日。
+                                        <ol class="event-article-ol event-article-ol--sub">
+                                            <li>
+                                                <strong>（1）首購禮：首獲 Points 50 點折扣</strong
+                                                ><br />
+                                                用戶於活動期間內登合作站點使用 My Toyota APP
+                                                以和泰Points兌換電子洗車券，即享折扣和泰 Points 50
+                                                點。（舉例：原價和泰Points 150
+                                                點商品，優惠使用和泰Points 100
+                                                點即可兌換）本優惠每位用戶限享一次（適和券集團會員帳號認定），限量
+                                                3,000 名，送完為止。
+                                            </li>
+                                            <li>
+                                                <strong
+                                                    >（2）使用禮：用一張送一張，用越多送越多</strong
+                                                ><br />
+                                                用戶於活動期間內登合作站點使用 My Toyota APP
+                                                電子洗車券完成洗車後，將獲贈相同品項洗車券 1
+                                                張，送到越多，送得越多。贈送之洗車券將於2026年1月底前自動派至您同一用帳
+                                                My Toyota APP
+                                                洗車地圖「洗車券庫」內，洗車券之使用有效期限為自獲贈日起90日；（舉例：用戶於活動贈送過後使用
+                                                My Toyota APP
+                                                至全國合作加油站兌換2張「品牌護膜手工洗車券」，則用戶將於2026年1月底前，於
+                                                My Toyota APP
+                                                洗車地圖「洗車券庫」內得到2張「品牌護膜手工洗車券」）。本優惠限量
+                                                5,000 張，每人不限次數使用，送完為止。
+                                            </li>
+                                        </ol>
+                                    </li>
+                                </ol>
+                            </section>
+
+                            <section class="event-article-content-section">
+                                <h2 class="event-article-section-title">注意事項：</h2>
+                                <ol class="event-article-ol">
+                                    <li>
+                                        本活動由和泰汽車股份有限公司（下稱主辦單位）主辦，用戶參加本活動時，即同意接受本活動辦法及注意事項之規範，如有任何違反之情事，主辦單位得取消其參與本活動資格或收回已發送之回饋項目，並對於任何破壞本活動之行為行使法律追訴權。
+                                    </li>
+                                    <li>
+                                        用戶若以惡意之電腦程式、違反法律及其他不正當或違反活動公平性之方式，濫用或欺騙本活動結果，一經主辦單位發現或被第三人檢舉，主辦單位得立即取消該用戶參與本活動資格，且該用戶已受領回饋項目，主辦單位得要求追回；若回饋項目有任何因減損或無法追回者，該用戶應進行賠償損失，用戶對於因違反相關規定而產生之一切法律責任，應自行負責。
+                                    </li>
+                                    <li>
+                                        用戶贈獲之回饋項目不得轉換、轉讓或折換成現金，主辦單位保留修改本活動及回饋項目等細節之權利。用戶同意主辦單位對所有已使用或領取回饋項目之後果無須負責，且不負任何賠償責任。
+                                    </li>
+                                    <li>
+                                        用戶同意將資產或產生之任何行為的資料紀錄偶，皆以主辦單位之電腦系統中時間紀錄為主。本活動如有任何因電腦、網絡、電話、技術或其他不可歸責於主辦單位之事由，而使用戶之資料有延遲、遺失、塗銷、無法辨識、毀損、無效或無法使用回饋項目之狀況；主辦單位不負任何法律責任，用戶不得異議。
+                                    </li>
+                                    <li>
+                                        主辦單位保留修改本活動及回饋項目、審查用戶資格等之權利，並保留隨時取消、終止、修改或暫停整本活動辦法；注意事項或回饋項目等相關細節，無需事先通知；如有於TOYOTA官網（http://www.toyota.com.tw）公告，不另發通知。
+                                    </li>
+                                    <li>
+                                        若因本活動發生糾紛時，以臺灣臺北地方法院為第一審管轄法院。
+                                    </li>
+                                    <li>
+                                        對本活動如有任何疑義或建議，請聯繫主辦單位【和泰汽車-活動小組】（ht.event@hotaimotor.com.tw）
+                                    </li>
+                                </ol>
+                            </section>
+                        </div>
+
+                        <!-- 返回按鈕 -->
+                        <div class="event-article-actions">
+                            <a href="customer-event.html" class="button">
+                                <div class="button-full-border"></div>
+                                <svg
+                                    class="arrow-long-right-icon"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    style="transform: scaleX(-1)"
+                                >
+                                    <path
+                                        d="M2.5 12L21.5 12M21.5 12L14.5 19M21.5 12L14.5 5"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                                <span class="button-text">返回列表</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-wrapper">
+                    <div class="footer-logo">
+                        <h2><img src="assets/images/common/logo_openhub.png" alt="openHub" /></h2>
+                    </div>
+                    <div class="footer-content">
+                        <div class="footer-info">
+                            <div class="footer-info-area">
+                                <h3>車主客服</h3>
+                                <ul>
+                                    <li>
+                                        <svg
+                                            class="phone-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M19.2217 15.2682L16.6817 14.9782C16.0717 14.9082 15.4717 15.1182 15.0417 15.5482L13.2017 17.3882C10.3717 15.9482 8.05174 13.6382 6.61174 10.7982L8.46174 8.94819C8.89174 8.51819 9.10174 7.91819 9.03174 7.30819L8.74174 4.78819C8.62174 3.77819 7.77174 3.01819 6.75174 3.01819H5.02174C3.89174 3.01819 2.95174 3.95819 3.02174 5.08819C3.55174 13.6282 10.3817 20.4482 18.9117 20.9782C20.0417 21.0482 20.9817 20.1082 20.9817 18.9782V17.2482C20.9917 16.2382 20.2317 15.3882 19.2217 15.2682Z"
+                                            />
+                                        </svg>
+                                        客服專線 03-328-1907
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="clock-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2ZM15.55 15.8L11.47 13.29C11.17 13.11 10.99 12.79 10.99 12.44V7.75C11 7.34 11.34 7 11.75 7C12.16 7 12.5 7.34 12.5 7.75V12.2L16.34 14.51C16.7 14.73 16.82 15.2 16.6 15.56C16.38 15.91 15.91 16.02 15.55 15.8Z"
+                                                fill="#001E3C"
+                                            />
+                                        </svg>
+                                        周一至周五 09:00~18:00（國定假日除外）
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="footer-info-area">
+                                <h3>業務洽詢</h3>
+                                <ul>
+                                    <li>
+                                        <svg
+                                            class="phone-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M19.2217 15.2682L16.6817 14.9782C16.0717 14.9082 15.4717 15.1182 15.0417 15.5482L13.2017 17.3882C10.3717 15.9482 8.05174 13.6382 6.61174 10.7982L8.46174 8.94819C8.89174 8.51819 9.10174 7.91819 9.03174 7.30819L8.74174 4.78819C8.62174 3.77819 7.77174 3.01819 6.75174 3.01819H5.02174C3.89174 3.01819 2.95174 3.95819 3.02174 5.08819C3.55174 13.6282 10.3817 20.4482 18.9117 20.9782C20.0417 21.0482 20.9817 20.1082 20.9817 18.9782V17.2482C20.9917 16.2382 20.2317 15.3882 19.2217 15.2682Z"
+                                            />
+                                        </svg>
+                                        03-318-7722 # 2282
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="mail-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM19.6 8.25L13.06 12.34C12.41 12.75 11.59 12.75 10.94 12.34L4.4 8.25C4.15 8.09 4 7.82 4 7.53C4 6.86 4.73 6.46 5.3 6.81L12 11L18.7 6.81C19.27 6.46 20 6.86 20 7.53C20 7.82 19.85 8.09 19.6 8.25Z"
+                                            />
+                                        </svg>
+                                        sales@openhub.com.tw
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="location-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M12 2.16125C7.8 2.16125 4 5.38125 4 10.3613C4 13.5413 6.45 17.2813 11.34 21.5913C11.72 21.9213 12.29 21.9213 12.67 21.5913C17.55 17.2813 20 13.5413 20 10.3613C20 5.38125 16.2 2.16125 12 2.16125ZM12 12.1613C10.9 12.1613 10 11.2613 10 10.1613C10 9.06125 10.9 8.16125 12 8.16125C13.1 8.16125 14 9.06125 14 10.1613C14 11.2613 13.1 12.1613 12 12.1613Z"
+                                                fill="#001E3C"
+                                            />
+                                        </svg>
+                                        桃園市龜山區復興三路8號5樓
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <nav class="footer-nav">
+                            <div class="footer-nav-area">
+                                <h3>產品服務</h3>
+                                <ul>
+                                    <li><a href="charge.html">充電服務</a></li>
+                                    <li><a href="car-wash.html">洗車服務</a></li>
+                                    <li><a href="integration.html">串接架構</a></li>
+                                    <li><a href="serve-map.html">服務地圖</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-nav-area">
+                                <h3>用戶專區</h3>
+                                <ul>
+                                    <li><a href="customer-event.html">活動資訊</a></li>
+                                    <li><a href="customer-faq.html">常見問題</a></li>
+                                    <li><a href="customer-news.html">相關新聞</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-nav-area">
+                                <h3>關於品牌</h3>
+                                <ul>
+                                    <li><a href="about.html">關於我們</a></li>
+                                    <li><a href="contact.html">聯絡我們</a></li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="footer-copyright">
+                        <p>© 2025 Copyright - Smartdesign Technology</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div class="side-button">
+            <svg
+                class="flash-icon"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M6.64515 12.7519L13.443 4.20419C13.7879 3.7705 14.4773 4.13644 14.3114 4.66513L12.7039 9.7871C12.6028 10.1092 12.8434 10.4368 13.181 10.4368H16.9003C17.3295 10.4368 17.5592 10.9421 17.2771 11.2655L9.74714 19.8972C9.38365 20.3139 8.71267 19.9195 8.8999 19.3992L10.7592 14.2324C10.8764 13.9066 10.635 13.5631 10.2887 13.5631H7.03648C6.6179 13.5631 6.38461 13.0795 6.64515 12.7519Z"
+                />
+            </svg>
+            <p>聯絡<br />我們</p>
+        </div>
+        <script src="assets/js/jquery-3.6.0.min.js"></script>
+        <script src="assets/js/header.js"></script>
+        <script src="assets/js/contact.js"></script>
+    </body>
+</html>

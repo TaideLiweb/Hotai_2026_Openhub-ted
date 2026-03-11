@@ -1,0 +1,634 @@
+@use "../base/index" as *;
+
+.charge-kv-bg {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 49vw;
+    left: 0;
+    @include media-breakpoint-up("md") {
+        top: 0;
+        left: 0;
+    }
+
+    .charge-kv-bg-wrapper {
+        width: 100%;
+        height: getVW(370, "mb");
+        position: sticky;
+        top: getVW(20, "mb");
+        overflow: hidden;
+        @include media-breakpoint-up("md") {
+            height: getVW(540, "pc");
+            top: getVW(60, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            height: 540px;
+            top: 60px;
+        }
+
+        .charge-kv-object {
+            width: getVW(375, "mb");
+            display: block;
+            position: absolute;
+            top: 10%;
+            left: 0%;
+            @include media-breakpoint-up("md") {
+                width: getVW(900, "pc");
+                top: 5%;
+                left: 50%;
+            }
+            @include media-breakpoint-up("lg") {
+                width: 900px;
+            }
+        }
+    }
+}
+
+.charge-hero-section {
+    height: getVW(370, "mb");
+    @include media-breakpoint-up("md") {
+        height: getVW(540, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        height: 540px;
+    }
+
+    .hero-section-content {
+        position: relative;
+    }
+    .hero-title-wrapper {
+        padding: 0 getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            padding: 0 getVW(40, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            padding: 0 40px;
+        }
+    }
+    .hero-title {
+        margin-bottom: getVW(10, "mb");
+        font-size: getVW(32, "mb");
+        @include media-breakpoint-up("md") {
+            font-size: getVW(72, "pc");
+            margin-bottom: getVW(10, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 72px;
+            margin-bottom: 10px;
+        }
+    }
+    .hero-subtitle {
+        line-height: 1.4;
+        font-size: getVW(18, "mb");
+        font-weight: bold;
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            font-size: getVW(32, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 32px;
+        }
+    }
+}
+
+.charge-section-1 {
+    padding: 0 0 getVW(60, "mb") 0;
+    @include media-breakpoint-up("md") {
+        padding: 0 0 getVW(60, "pc") 0;
+    }
+    @include media-breakpoint-up("lg") {
+        padding: 0 0 60px 0;
+    }
+    .content {
+        padding: getVW(20, "mb");
+
+        background-color: $color_white_FFF;
+        border-radius: getVW(40, "mb");
+
+        @include media-breakpoint-up("md") {
+            padding: getVW(60, "pc") getVW(90, "pc");
+            margin: 0 getVW(-40, "pc");
+            border-radius: getVW(60, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            padding: 60px 90px;
+            margin: 0 -40px;
+            border-radius: 60px;
+        }
+    }
+    .title {
+        text-align: center;
+        line-height: 1.4;
+        font-size: getVW(28, "mb");
+        font-weight: bold;
+        margin-bottom: getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            font-size: getVW(52, "pc");
+            margin-bottom: getVW(20, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 52px;
+            margin-bottom: 20px;
+        }
+    }
+    .card-wrapper {
+        .card-item {
+            padding: getVW(40, "mb") getVW(10, "mb");
+            color: $color_white_FFF;
+            // background-blend-mode: multiply;
+            background-blend-mode: color;
+            // background-size: cover;
+            background-repeat: no-repeat;
+            border-radius: getVW(40, "mb");
+
+            @include media-breakpoint-up("md") {
+                padding: getVW(60, "pc") getVW(20, "pc");
+                border-radius: getVW(40, "pc");
+            }
+            @include media-breakpoint-up("lg") {
+                padding: 60px 20px;
+                border-radius: 40px;
+            }
+        }
+
+        .card-item:nth-child(1) {
+            margin-bottom: getVW(40, "mb");
+            background-position: 77% center;
+            background-size: 260% 100%;
+            background-image:
+                linear-gradient(#00285f99, #00285f99),
+                url("../../assets/images/charge/charge_difficult_bg_01.jpg");
+            @include media-breakpoint-up("md") {
+                background-size: cover;
+                margin-bottom: getVW(40, "pc");
+            }
+            @include media-breakpoint-up("lg") {
+                margin-bottom: 40px;
+            }
+        }
+
+        .card-item:nth-child(2) {
+            background-position: center;
+            background-size: 260% 100%;
+            background-image:
+                linear-gradient(#00285f99, #00285f99),
+                url("../../assets/images/charge/charge_difficult_bg_02.jpg");
+            @include media-breakpoint-up("md") {
+                background-size: cover;
+                margin-bottom: getVW(40, "pc");
+            }
+            @include media-breakpoint-up("lg") {
+                margin-bottom: 40px;
+            }
+        }
+    }
+    .card-title {
+        text-align: center;
+        line-height: 1.4;
+        font-size: getVW(22, "mb");
+        font-weight: bold;
+        margin-bottom: getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            font-size: getVW(42, "pc");
+            margin-bottom: getVW(20, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+    }
+    .articles-wrapper {
+        display: flex;
+        flex-direction: column;
+        @include media-breakpoint-up("md") {
+            flex-direction: row;
+        }
+    }
+    .article-item {
+        padding: getVW(20, "mb");
+        display: flex;
+        align-items: center;
+        gap: getVW(10, "mb");
+        @include media-breakpoint-up("md") {
+            flex: 1;
+            flex-direction: column;
+            padding: getVW(20, "pc");
+            gap: getVW(10, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            padding: 20px;
+            gap: 10px;
+        }
+    }
+    .article-img {
+        width: getVW(60, "mb");
+        height: getVW(60, "mb");
+        @include media-breakpoint-up("md") {
+            width: getVW(120, "pc");
+            height: getVW(120, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 120px;
+            height: 120px;
+        }
+    }
+    .article-text {
+        line-height: 1.4;
+        font-size: getVW(16, "mb");
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            font-size: getVW(22, "pc");
+            text-align: center;
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 22px;
+        }
+    }
+}
+
+.charge-section-2 {
+    background-color: $color_black_283764E5;
+    backdrop-filter: blur(6px);
+    .title-wrapper {
+        margin-bottom: getVW(20, "mb");
+        text-align: center;
+        line-height: 1.4;
+        color: $color_white_FFF;
+        @include media-breakpoint-up("md") {
+            margin-bottom: getVW(50, "pc");
+            line-height: 1.6;
+        }
+        @include media-breakpoint-up("lg") {
+            margin-bottom: 50px;
+        }
+    }
+    .title {
+        font-size: getVW(28, "mb");
+        margin-bottom: getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            font-size: getVW(52, "pc");
+            margin-bottom: getVW(20, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 52px;
+            margin-bottom: 20px;
+        }
+    }
+    .sub-title {
+        font-size: getVW(16, "mb");
+        @include media-breakpoint-up("md") {
+            font-size: getVW(24, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 24px;
+        }
+    }
+
+    .articles-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            flex-direction: row;
+            gap: getVW(50, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            gap: 50px;
+        }
+    }
+    .article-item {
+        position: relative;
+        @include media-breakpoint-up("md") {
+            flex: 1;
+        }
+    }
+    .article-bg {
+        width: 100%;
+        display: block;
+        border-radius: getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            border-radius: getVW(40, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            border-radius: 40px;
+        }
+    }
+    .article-description {
+        width: 100%;
+        height: 100%;
+        padding: getVW(20, "mb");
+        line-height: 1.4;
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: end;
+        text-align: center;
+        gap: getVW(4, "mb");
+        @include media-breakpoint-up("md") {
+            padding: getVW(40, "pc");
+            gap: getVW(10, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            padding: 40px;
+            gap: 10px;
+        }
+    }
+    .article-title {
+        font-size: getVW(22, "mb");
+        font-weight: bold;
+        @include media-breakpoint-up("md") {
+            font-size: getVW(42, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 42px;
+        }
+    }
+    .article-text {
+        font-size: getVW(16, "mb");
+        @include media-breakpoint-up("md") {
+            font-size: getVW(22, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 22px;
+        }
+    }
+}
+
+.charge-section-3 {
+    background-image:
+        linear-gradient(#00285f99, #00285f99), url("../../assets/images/charge/charge_value_bg.jpg");
+    // background-blend-mode: color;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    .title-wrapper {
+        margin-bottom: getVW(20, "mb");
+        line-height: 1.4;
+        text-align: center;
+        @include media-breakpoint-up("md") {
+            margin-bottom: getVW(40, "pc");
+            line-height: 1.6;
+        }
+        @include media-breakpoint-up("lg") {
+            margin-bottom: 40px;
+        }
+    }
+    .title {
+        font-size: getVW(28, "mb");
+        font-weight: bold;
+        color: $color_white_FFF;
+        text-align: center;
+        @include media-breakpoint-up("md") {
+            font-size: getVW(52, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 52px;
+        }
+    }
+    .articles-wrapper {
+        margin-bottom: getVW(20, "mb");
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            margin-bottom: getVW(40, "pc");
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: getVW(20, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            margin-bottom: 40px;
+            gap: 20px;
+        }
+    }
+    .article-item {
+        padding: getVW(20, "mb");
+        display: flex;
+        align-items: center;
+        gap: getVW(10, "mb");
+        border-radius: getVW(20, "mb");
+        background-color: #ffffffe6;
+        @include media-breakpoint-up("md") {
+            flex: 1;
+            padding: getVW(20, "pc");
+            gap: getVW(10, "pc");
+            border-radius: getVW(20, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            padding: 20px;
+            gap: 10px;
+            border-radius: 20px;
+        }
+    }
+    .article-icon {
+        width: getVW(60, "mb");
+        height: getVW(60, "mb");
+        @include media-breakpoint-up("md") {
+            width: getVW(120, "pc");
+            height: getVW(120, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 120px;
+            height: 120px;
+        }
+    }
+    .article-text {
+        line-height: 1.4;
+        font-size: getVW(16, "mb");
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            font-size: getVW(22, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 22px;
+        }
+    }
+    .button-wrapper {
+        display: flex;
+        justify-content: center;
+    }
+
+    .button {
+        background-color: $color_white_FFF;
+        .button-text {
+            color: $color_black_001E3C;
+        }
+        .arrow-long-right-icon {
+            stroke: $color_black_001E3C;
+        }
+        &:before {
+            background-color: $color_gray_F5FAFF;
+        }
+        &:after {
+            display: none;
+        }
+    }
+}
+.charge-section-4 {
+    background-color: #ffffffcc;
+    backdrop-filter: blur(54px);
+
+    .title {
+        text-align: center;
+        line-height: 1.4;
+        font-size: getVW(28, "mb");
+        font-weight: bold;
+        margin-bottom: getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            font-size: getVW(52, "pc");
+            margin-bottom: getVW(20, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 52px;
+            margin-bottom: 20px;
+        }
+    }
+
+    .articles-wrapper {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: getVW(50, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            gap: 50px;
+        }
+    }
+    .article-item {
+        position: relative;
+    }
+    .article-bg {
+        width: 100%;
+        border-radius: getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            border-radius: getVW(40, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            border-radius: 40px;
+        }
+    }
+    .article-description {
+        width: 100%;
+        height: 100%;
+        padding: getVW(20, "mb");
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        align-items: start;
+        color: $color_white_FFF;
+        @include media-breakpoint-up("md") {
+            padding: getVW(40, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            padding: 40px;
+        }
+    }
+    .article-title {
+        font-size: getVW(22, "mb");
+        font-weight: bold;
+        line-height: 1.4;
+        margin-bottom: getVW(4, "mb");
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            font-size: getVW(32, "pc");
+            margin-bottom: getVW(10, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+    }
+    .article-text {
+        font-size: getVW(16, "mb");
+        line-height: 1.4;
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            font-size: getVW(22, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 22px;
+        }
+    }
+}
+
+.charge-section-5 {
+    background-color: #ffffffcc;
+    backdrop-filter: blur(54px);
+
+    .title {
+        text-align: center;
+        line-height: 1.4;
+        font-size: getVW(28, "mb");
+        font-weight: bold;
+        margin-bottom: getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            font-size: getVW(52, "pc");
+            margin-bottom: getVW(20, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 52px;
+            margin-bottom: 20px;
+        }
+    }
+    .articles-wrapper {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: getVW(50, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            gap: 50px;
+        }
+    }
+    .article-item {
+        position: relative;
+    }
+    .article-bg {
+        width: 100%;
+        border-radius: getVW(20, "mb");
+        @include media-breakpoint-up("md") {
+            border-radius: getVW(40, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            border-radius: 40px;
+        }
+    }
+    .article-text {
+        width: 100%;
+        height: 100%;
+        padding: getVW(20, "mb");
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: getVW(16, "mb");
+        line-height: 1.4;
+        text-align: center;
+        color: $color_white_FFF;
+        @include media-breakpoint-up("md") {
+            padding: getVW(40, "pc");
+            line-height: 1.6;
+            font-size: getVW(22, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            padding: 40px;
+            font-size: 22px;
+        }
+    }
+}

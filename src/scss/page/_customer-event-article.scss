@@ -1,0 +1,213 @@
+@use "../base/index" as *;
+
+// ── 整體區塊 ─────────────────────────────────────────────────
+.event-article-section {
+    padding: getVW(110, "mb") 0 0;
+
+    @include media-breakpoint-up("md") {
+        padding: getVW(160, "pc") 0 0;
+    }
+    @include media-breakpoint-up("lg") {
+        padding: 160px 0 0;
+    }
+}
+
+// ── 文章卡片容器 ─────────────────────────────────────────────
+.event-article {
+    overflow: hidden;
+}
+
+// ── 文章標頭 ─────────────────────────────────────────────────
+.event-article-header {
+    margin-bottom: getVW(40, "mb");
+    @include media-breakpoint-up("md") {
+        margin-bottom: getVW(60, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        margin-bottom: 60px;
+    }
+}
+
+.event-article-title {
+    font-size: getVW(28, "mb");
+    font-weight: 700;
+    color: $color_black_283764;
+    line-height: 1.4;
+    padding-bottom: getVW(10, "mb");
+    margin-bottom: getVW(30, "mb");
+    border-bottom: getVW(2, "mb") solid $color_blue_006EDC;
+
+    @include media-breakpoint-up("md") {
+        line-height: 1.6;
+        font-size: getVW(52, "pc");
+        padding-bottom: getVW(20, "pc");
+        margin-bottom: getVW(20, "pc");
+        border-bottom: getVW(3, "pc") solid $color_blue_006EDC;
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 52px;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+        border-bottom: 3px solid $color_blue_006EDC;
+    }
+}
+
+.event-article-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: $color_black_283764E5;
+    font-size: getVW(16, "mb");
+
+    @include media-breakpoint-up("md") {
+        flex-direction: row;
+        align-items: center;
+        gap: getVW(10, "pc");
+        font-size: getVW(24, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 10px;
+        font-size: 24px;
+    }
+}
+
+// ── 日期區塊（calendar-icon + time 的組合）───────────────────
+.event-article-date {
+    display: inline-flex;
+    align-items: center;
+    gap: getVW(6, "mb");
+
+    @include media-breakpoint-up("md") {
+        gap: getVW(8, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 8px;
+    }
+
+    .calendar-icon {
+        flex-shrink: 0;
+        width: getVW(18, "mb");
+        height: getVW(18, "mb");
+
+        @include media-breakpoint-up("md") {
+            width: getVW(24, "pc");
+            height: getVW(24, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 24px;
+            height: 24px;
+        }
+    }
+}
+
+// ── Banner 圖片 ───────────────────────────────────────────────
+.event-article-banner {
+    width: 100%;
+    border-radius: getVW(10, "mb");
+    overflow: hidden;
+    @include media-breakpoint-up("md") {
+        border-radius: getVW(20, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        border-radius: 20px;
+    }
+    img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+}
+
+// ── 文章主體 ─────────────────────────────────────────────────
+.event-article-body {
+    color: $color_black_001E3C;
+    line-height: 1.4;
+    font-size: getVW(14, "mb");
+
+    @include media-breakpoint-up("md") {
+        max-width: getVW(1200, "pc");
+        margin: 0 auto;
+        font-size: getVW(20, "pc");
+        line-height: 1.6;
+    }
+    @include media-breakpoint-up("lg") {
+        max-width: 1200px;
+        font-size: 20px;
+    }
+}
+
+.event-article-content-section {
+    & + & {
+        padding: 0 0 getVW(20, "mb");
+
+        @include media-breakpoint-up("md") {
+            padding: 0 0 getVW(60, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            padding: 0 0 60px;
+        }
+    }
+}
+
+.event-article-section-title {
+    font-size: getVW(16, "mb");
+    font-weight: 700;
+    color: $color_black_283764;
+
+    @include media-breakpoint-up("md") {
+        font-size: getVW(20, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 20px;
+    }
+}
+
+// ── 有序列表 ─────────────────────────────────────────────────
+.event-article-ol {
+    padding-left: getVW(18, "mb");
+    list-style-type: decimal;
+
+    @include media-breakpoint-up("md") {
+        padding-left: getVW(24, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        padding-left: 24px;
+    }
+
+    li {
+        font-size: getVW(13, "mb");
+        color: $color_black_283764;
+        line-height: 1.8;
+
+        @include media-breakpoint-up("md") {
+            font-size: getVW(18, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 18px;
+        }
+    }
+
+    // 子層 (1)(2) 列表
+    &.event-article-ol--sub {
+        list-style-type: none;
+        padding-left: 0;
+        li {
+            margin-bottom: getVW(10, "mb");
+            @include media-breakpoint-up("md") {
+                margin-bottom: getVW(10, "pc");
+            }
+            @include media-breakpoint-up("lg") {
+                margin-bottom: 10px;
+            }
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+    }
+}
+
+// ── 返回按鈕區域 ─────────────────────────────────────────────
+.event-article-actions {
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,579 @@
+@use "../base/index" as *;
+
+.contact-hero-section {
+    height: getVW(195, "mb");
+    @include media-breakpoint-up("md") {
+        height: getVW(480, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        height: 480px;
+    }
+
+    .hero-section-content {
+        position: relative;
+    }
+    .hero-title-wrapper {
+        padding: 0 getVW(20, "mb");
+        text-align: center;
+        @include media-breakpoint-up("md") {
+            padding: 0 getVW(40, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            padding: 0 40px;
+        }
+    }
+    .hero-title {
+        margin-bottom: getVW(10, "mb");
+        font-size: getVW(32, "mb");
+        letter-spacing: -2px;
+        @include media-breakpoint-up("md") {
+            font-size: getVW(72, "pc");
+            margin-bottom: getVW(10, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 72px;
+            margin-bottom: 10px;
+        }
+    }
+    .hero-subtitle {
+        line-height: 1.4;
+        font-size: getVW(18, "mb");
+        font-weight: bold;
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            font-size: getVW(32, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 32px;
+        }
+    }
+}
+
+// -------------------------------------------------------
+// Contact Section
+// -------------------------------------------------------
+
+.contact-section {
+    padding: 0;
+    @include media-breakpoint-up("md") {
+        padding: 0;
+    }
+    @include media-breakpoint-up("lg") {
+        padding: 0;
+    }
+}
+
+// 兩欄 layout
+.contact-layout {
+    display: flex;
+    flex-direction: column;
+    gap: getVW(20, "mb");
+
+    @include media-breakpoint-up("md") {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: getVW(60, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 60px;
+    }
+}
+
+// -------------------------------------------------------
+// 左側：特色列表
+// -------------------------------------------------------
+
+.contact-features {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    @include media-breakpoint-up("md") {
+        flex: 2 0 0;
+        align-items: start;
+        gap: getVW(40, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 40px;
+    }
+}
+
+.contact-feature-item {
+    width: getVW(255, "mb");
+    display: flex;
+    align-items: center;
+    gap: getVW(16, "mb");
+
+    @include media-breakpoint-up("md") {
+        width: initial;
+        gap: getVW(20, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 20px;
+    }
+}
+
+.contact-feature-icon {
+    width: getVW(60, "mb");
+    height: getVW(60, "mb");
+    object-fit: contain;
+    flex-shrink: 0;
+
+    @include media-breakpoint-up("md") {
+        width: getVW(80, "pc");
+        height: getVW(80, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+.contact-feature-text {
+    font-size: getVW(18, "mb");
+    font-weight: 600;
+    color: $color_black_283764;
+    line-height: 1.4;
+
+    @include media-breakpoint-up("md") {
+        font-size: getVW(32, "pc");
+        line-height: 1.6;
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 32px;
+    }
+}
+
+// -------------------------------------------------------
+// 右側：表單卡片
+// -------------------------------------------------------
+
+.contact-form-card {
+    flex: 3 0 0;
+    background: $color_white_FFF;
+    border-radius: getVW(20, "mb");
+    padding: getVW(20, "mb");
+    box-shadow: 0 4px 40px rgba($color_blue_004196, 0.1);
+
+    @include media-breakpoint-up("md") {
+        border-radius: getVW(40, "pc");
+        padding: getVW(40, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        border-radius: 40px;
+        padding: 40px;
+    }
+}
+
+.contact-form-title {
+    line-height: 1.4;
+    font-size: getVW(28, "mb");
+    font-weight: 700;
+    color: $color_black_001E3C;
+    margin-bottom: getVW(20, "mb");
+
+    @include media-breakpoint-up("md") {
+        line-height: 1.6;
+        font-size: getVW(52, "pc");
+        margin-bottom: getVW(20, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 52px;
+        margin-bottom: 20px;
+    }
+}
+
+.contact-form-desc {
+    margin-bottom: getVW(20, "mb");
+    padding-bottom: getVW(20, "mb");
+    font-size: getVW(16, "mb");
+    color: $color_black_001E3C;
+    line-height: 1.4;
+    border-bottom: 1px solid $color_blue_AABEF0;
+
+    @include media-breakpoint-up("md") {
+        margin-bottom: getVW(40, "pc");
+        padding-bottom: getVW(40, "pc");
+        line-height: 1.6;
+        font-size: getVW(24, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        margin-bottom: 40px;
+        padding-bottom: 40px;
+        font-size: 24px;
+    }
+}
+
+// -------------------------------------------------------
+// 表單列
+// -------------------------------------------------------
+
+.contact-form-row {
+    display: flex;
+    flex-direction: column;
+    gap: getVW(8, "mb");
+    margin-bottom: getVW(20, "mb");
+
+    @include media-breakpoint-up("md") {
+        flex-direction: row;
+
+        gap: getVW(16, "pc");
+        margin-bottom: getVW(16, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 16px;
+        margin-bottom: 16px;
+    }
+
+    &.contact-form-row--textarea {
+        margin-bottom: getVW(12, "mb");
+    }
+}
+
+.contact-form-label {
+    font-size: getVW(16, "mb");
+    font-weight: 600;
+    color: $color_black_283764;
+    flex-shrink: 0;
+
+    @include media-breakpoint-up("md") {
+        width: getVW(160, "pc");
+        margin-top: getVW(8, "pc");
+        font-size: getVW(20, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        width: 160px;
+        margin-top: 8px;
+        font-size: 20px;
+    }
+
+    .required {
+        // color: #e05c5c;
+        margin-left: 2px;
+    }
+}
+
+.contact-form-input {
+    border: 1px solid $color_gray_DCE6FF;
+    border-radius: getVW(12, "mb");
+    padding: getVW(12, "mb") getVW(16, "mb");
+    font-size: getVW(14, "mb");
+    line-height: 1.4;
+    color: $color_black_283764;
+    outline: none;
+    background: transparent;
+    transition: border-color 0.2s ease;
+
+    &::placeholder {
+        color: $color_black_283764E5;
+    }
+
+    &:focus {
+        border-color: $color_blue_006EDC;
+    }
+
+    @include media-breakpoint-up("md") {
+        width: 100%;
+        border-radius: getVW(12, "pc");
+        padding: getVW(12, "pc") getVW(16, "pc");
+        font-size: getVW(20, "pc");
+        line-height: 1.6;
+    }
+    @include media-breakpoint-up("lg") {
+        border-radius: 12px;
+        padding: 12px 16px;
+        font-size: 20px;
+    }
+}
+
+.contact-form-select-wrap {
+    position: relative;
+    width: 100%;
+
+    .custom-select {
+        position: relative;
+        width: 100%;
+    }
+
+    // trigger 外框
+    .custom-select-trigger {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        background: $color_white_FFF;
+        border: 1px solid $color_gray_DCE6FF;
+        border-radius: getVW(12, "mb");
+        padding: getVW(12, "mb") getVW(14, "mb");
+        cursor: pointer;
+        outline: none;
+        transition: border-color 0.2s ease;
+
+        @include media-breakpoint-up("md") {
+            border-radius: getVW(12, "pc");
+            padding: getVW(12, "pc") getVW(14, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            border-radius: 12px;
+            padding: 12px 14px;
+        }
+    }
+
+    .custom-select.is-open .custom-select-trigger {
+        border-color: $color_blue_006EDC;
+    }
+
+    // 顯示的文字
+    .custom-select-value {
+        font-size: getVW(14, "mb");
+        color: $color_black_283764;
+        text-align: left;
+        line-height: 1.5;
+
+        &.is-placeholder {
+            color: $color_black_283764E5;
+        }
+
+        @include media-breakpoint-up("md") {
+            font-size: getVW(20, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 20px;
+        }
+    }
+
+    // arrow 旋轉
+    .arrow-down-icon {
+        flex-shrink: 0;
+        transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .custom-select.is-open .arrow-down-icon {
+        transform: rotate(180deg);
+    }
+
+    // 下拉面板
+    .custom-select-dropdown {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: $color_white_FFF;
+        border-top: none;
+        border-bottom-left-radius: getVW(8, "mb");
+        border-bottom-right-radius: getVW(8, "mb");
+        box-shadow: 0 8px 24px rgba($color_blue_004196, 0.12);
+        z-index: 1;
+        overflow: hidden;
+
+        @include media-breakpoint-up("md") {
+            border-bottom-left-radius: getVW(8, "pc");
+            border-bottom-right-radius: getVW(8, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            border-bottom-left-radius: 8px;
+            border-bottom-right-radius: 8px;
+        }
+    }
+    .custom-select.is-open .custom-select-dropdown {
+        display: block;
+    }
+
+    .custom-select-options {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .custom-select-option {
+        padding: getVW(14, "mb") getVW(16, "mb");
+        font-size: getVW(14, "mb");
+        color: $color_black_283764;
+        cursor: pointer;
+        transition: background 0.3s;
+        line-height: 1.5;
+
+        &:hover {
+            background: rgba($color_blue_AABEF0, 0.3);
+        }
+
+        &.is-selected {
+            background: rgba($color_blue_AABEF0, 0.3);
+            color: $color_blue_004196;
+        }
+
+        @include media-breakpoint-up("md") {
+            padding: getVW(14, "pc") getVW(16, "pc");
+            font-size: getVW(16, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            padding: 14px 16px;
+            font-size: 16px;
+        }
+    }
+}
+
+.contact-form-textarea {
+    border: 1px solid $color_gray_DCE6FF;
+    border-radius: getVW(12, "mb");
+    padding: getVW(12, "mb") getVW(16, "mb");
+    font-size: getVW(14, "mb");
+    color: $color_black_283764;
+    outline: none;
+    background: transparent;
+    resize: vertical;
+    min-height: getVW(100, "mb");
+    font-family: inherit;
+    line-height: 1.6;
+    transition: border-color 0.2s ease;
+
+    &::placeholder {
+        color: $color_black_283764E5;
+    }
+
+    &:focus {
+        border-color: $color_blue_006EDC;
+    }
+
+    @include media-breakpoint-up("md") {
+        width: 100%;
+        border-radius: getVW(12, "pc");
+        padding: getVW(12, "pc") getVW(16, "pc");
+        font-size: getVW(20, "pc");
+        min-height: getVW(100, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        border-radius: 12px;
+        padding: 12px 14px;
+        font-size: 20px;
+        min-height: 100px;
+    }
+}
+
+.contact-form-submit-wrap {
+    display: flex;
+    justify-content: center;
+    .button {
+        min-width: getVW(120, "mb");
+        @include media-breakpoint-up("md") {
+            min-width: getVW(160, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            min-width: 160px;
+        }
+    }
+}
+
+.contact-form-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: getVW(14, "mb") getVW(48, "mb");
+    background: $color_blue_006EDC;
+    color: $color_white_FFF;
+    border: none;
+    border-radius: 100px;
+    font-size: getVW(16, "mb");
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+
+    &:hover {
+        background: $color_blue_004196;
+        box-shadow: 0 4px 16px rgba($color_blue_004196, 0.35);
+    }
+
+    @include media-breakpoint-up("md") {
+        padding: getVW(14, "pc") getVW(52, "pc");
+        font-size: getVW(18, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        padding: 14px 52px;
+        font-size: 18px;
+    }
+}
+
+// ── 送出成功畫面 ──────────────────────────────────────────────
+// 表單送出後隱藏，由 contact.js 控制
+.contact-form.is-hidden {
+    display: none;
+}
+
+.contact-form-success {
+    display: none;
+    width: 100%;
+    height: getVW(400, "mb");
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    // 表單送出後顯示，由 contact.js 控制
+    &.is-visible {
+        display: flex;
+    }
+
+    @include media-breakpoint-up("md") {
+        height: getVW(640, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        height: 640px;
+    }
+}
+
+.contact-form-success-icon {
+    width: getVW(80, "mb");
+    margin-bottom: 0px;
+    img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    @include media-breakpoint-up("md") {
+        width: getVW(100, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        width: 100px;
+    }
+}
+
+.contact-form-success-title {
+    color: $color_blue_006EDC;
+    font-size: getVW(22, "mb");
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 5px;
+
+    @include media-breakpoint-up("md") {
+        font-size: getVW(28, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 28px;
+    }
+}
+
+.contact-form-success-desc {
+    color: $color_black_283764;
+    font-size: getVW(14, "mb");
+    line-height: 1.6;
+
+    @include media-breakpoint-up("md") {
+        font-size: getVW(16, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 16px;
+    }
+}
+
+.contact-form-success-btn {
+    position: absolute;
+    bottom: 0;
+}

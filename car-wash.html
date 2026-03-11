@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="src/css/swiper.css" />
+        <link rel="stylesheet" href="src/css/car-wash.css" />
+    </head>
+    <body class="body-bg-image-floor-1">
+        <header class="header">
+            <div class="header-content">
+                <a class="header-logo" href="index.html">
+                    <img
+                        class="header-logo-img"
+                        src="assets/images/common/logo_openhub.png"
+                        alt="openHub"
+                    />
+                    <span class="header-logo-text">全方位出行漫遊</span>
+                </a>
+                <button type="button" class="header-hamburger">
+                    <span></span>
+                </button>
+                <nav class="header-nav">
+                    <ul>
+                        <li>
+                            <a class="header-nav-link" href="charge.html">充電</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link active" href="car-wash.html">洗車</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="integration.html">串接架構</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="serve-map.html">服務地圖</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link header-more-link" href="#"
+                                >用戶專區
+                                <svg
+                                    class="arrow-down-icon"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M5 8.75958L10.5481 14.6159C11.3369 15.4486 12.663 15.4486 13.4519 14.6159L19 8.75958"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                    />
+                                </svg>
+                            </a>
+                            <ul>
+                                <li>
+                                    <a class="header-nav-link" href="customer-event.html"
+                                        >活動資訊</a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="header-nav-link" href="customer-faq.html">常見問題</a>
+                                </li>
+                                <li>
+                                    <a class="header-nav-link" href="customer-news.html"
+                                        >相關新聞</a
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="about.html">關於我們</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="contact.html">聯絡我們</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <nav class="mobile-nav">
+            <svg
+                class="close-icon"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <rect
+                    x="6.87354"
+                    y="5.81281"
+                    width="16"
+                    height="1.5"
+                    rx="0.75"
+                    transform="rotate(45 6.87354 5.81281)"
+                />
+                <rect
+                    x="5.81299"
+                    y="17.1265"
+                    width="16"
+                    height="1.5"
+                    rx="0.75"
+                    transform="rotate(-45 5.81299 17.1265)"
+                />
+            </svg>
+            <ul>
+                <li>
+                    <a class="mobile-nav-link" href="charge.html">充電</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link active" href="car-wash.html">洗車</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="integration.html">串接架構</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="serve-map.html">服務地圖</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link mobile-more-link" href="#"
+                        >用戶專區
+                        <svg
+                            class="arrow-down-icon"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M5 8.75958L10.5481 14.6159C11.3369 15.4486 12.663 15.4486 13.4519 14.6159L19 8.75958"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                            />
+                        </svg>
+                    </a>
+                    <ul>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-event.html">活動資訊</a>
+                        </li>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-faq.html">常見問題</a>
+                        </li>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-news.html">相關新聞</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="about.html">關於我們</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="contact.html">聯絡我們</a>
+                </li>
+            </ul>
+        </nav>
+        <main>
+            <section class="hero-section car-wash-hero-section">
+                <div class="container">
+                    <div class="hero-section-content">
+                        <div class="hero-title-wrapper">
+                            <h1 class="hero-title">
+                                一次串接<span class="break-line-mb"></span
+                                ><span class="color-006EDC">開啟全台洗車版圖</span>
+                            </h1>
+                            <p class="hero-subtitle">放大您的服務連結力</p>
+                        </div>
+                        <div class="button-wrapper">
+                            <button class="button">
+                                <div class="button-full-border"></div>
+                                <span class="button-text">了解串接架構</span>
+                                <svg
+                                    class="arrow-long-right-icon"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M2.5 12L21.5 12M21.5 12L14.5 19M21.5 12L14.5 5"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="car-wash-kv">
+                <div class="car-wash-kv-wrapper">
+                    <div class="car-wash-kv-object-pc"></div>
+                    <div class="car-wash-kv-object-mb"></div>
+                </div>
+            </div>
+            <section class="car-wash-section-1">
+                <div class="container">
+                    <div class="content">
+                        <div class="title-wrapper">
+                            <h2 class="title">掌握車主日常，拓展全方位出行服務</h2>
+                            <p class="sub-title">
+                                洗車是車主固定的日常需求，讓您的品牌自然地走進車主生活，豐富車主的行車體驗
+                            </p>
+                        </div>
+                        <div class="card-wrapper">
+                            <div class="card-item">
+                                <div class="articles-wrapper">
+                                    <article class="article-item">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/carwash/carwash_feature_icon_01.webp"
+                                            alt="carwash_feature_icon_01"
+                                        />
+                                        <p class="article-text">
+                                            掌握車主日常需求<br />有效提高App使用率與黏著度
+                                            <!-- <span class="break-line-pc"></span> -->
+                                        </p>
+                                    </article>
+                                    <article class="article-item">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/carwash/carwash_feature_icon_02.webp"
+                                            alt="carwash_feature_icon_02"
+                                        />
+                                        <p class="article-text">
+                                            擴展服務深度<br />
+                                            打造「一站式」車主生活中心
+                                        </p>
+                                    </article>
+                                    <article class="article-item">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/carwash/carwash_feature_icon_03.webp"
+                                            alt="carwash_feature_icon_03"
+                                        />
+                                        <p class="article-text">
+                                            創造更深層的服務價值<br />
+                                            擴大品牌在車主生活中的影響力
+                                        </p>
+                                    </article>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="car-wash-section-2">
+                <div class="container">
+                    <div class="content">
+                        <div class="title-wrapper">
+                            <h2 class="title">
+                                OpenHub<span class="break-line-mb"></span>加速您的服務部署
+                            </h2>
+                            <p class="sub-title">高效率、低成本的市場擴張方案</p>
+                        </div>
+                        <div class="articles-wrapper">
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/carwash/carwash_serve_img_01.webp"
+                                    alt="carwash_serve_img_01"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">單次串接，快速擴展市場</h3>
+                                    <p class="article-text">
+                                        省去與多家供應方洽談、開發與對接的時間和成本，只需一次串接，即可導入全台洗車服務。
+                                    </p>
+                                </div>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/carwash/carwash_serve_img_02.webp"
+                                    alt="carwash_serve_img_02"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">無痛享有高市佔率洗車服務版圖</h3>
+                                    <p class="article-text">
+                                        OpenHub
+                                        已整合市場上主要的洗車品牌與據點，導入後即可擁有完整、穩定的服務。
+                                    </p>
+                                </div>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/carwash/carwash_serve_img_03.webp"
+                                    alt="carwash_serve_img_03"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">提供標準洗車流程介面，快速上線</h3>
+                                    <p class="article-text">
+                                        我們提供完整、直覺且經過市場驗證的標準洗車流程與公版網頁，可大幅縮短開發時程。也可選擇串接
+                                        API，以實現高度客製化的使用者體驗。
+                                    </p>
+                                </div>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/carwash/carwash_serve_img_04.webp"
+                                    alt="carwash_serve_img_04"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">完整行銷與交易工具一站具備</h3>
+                                    <p class="article-text">
+                                        平台內建優惠券、金流、票券核銷等模組，您無需自行開發即可具備交易、行銷與推動能力。
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="car-wash-section-3">
+                <div class="container">
+                    <div class="content">
+                        <div class="title-wrapper">
+                            <h2 class="title">洗車服務實際畫面</h2>
+                        </div>
+                        <div class="carousel-wrapper">
+                            <div class="swiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/carwash/carwash_carousel_step_01.webp"
+                                            width="100%"
+                                            alt="carwash_carousel_step_01"
+                                        />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/carwash/carwash_carousel_step_02.webp"
+                                            width="100%"
+                                            alt="carwash_carousel_step_02"
+                                        />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/carwash/carwash_carousel_step_03.webp"
+                                            width="100%"
+                                            alt="carwash_carousel_step_03"
+                                        />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/carwash/carwash_carousel_step_04.webp"
+                                            width="100%"
+                                            alt="carwash_carousel_step_04"
+                                        />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/carwash/carwash_carousel_step_05.webp"
+                                            width="100%"
+                                            alt="carwash_carousel_step_05"
+                                        />
+                                    </div>
+                                </div>
+                                <div class="swiper-button-wrapper">
+                                    <div class="swiper-button-prev">
+                                        <svg
+                                            class="arrow-short-left-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 18 18"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M16.125 9L1.875 9M1.875 9L7.125 14.25M1.875 9L7.125 3.75"
+                                                stroke-width="1.5"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+                                        </svg>
+                                    </div>
+                                    <div class="swiper-pagination"></div>
+                                    <div class="swiper-button-next">
+                                        <svg
+                                            class="arrow-short-right-icon"
+                                            width="18"
+                                            height="18"
+                                            viewBox="0 0 18 18"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M1.875 9L16.125 9M16.125 9L10.875 14.25M16.125 9L10.875 3.75"
+                                                stroke-width="1.5"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="button-wrapper">
+                            <button class="button">
+                                <div class="button-full-border"></div>
+                                <span class="button-text">立即導入</span>
+                                <svg
+                                    class="arrow-long-right-icon"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M2.5 12L21.5 12M21.5 12L14.5 19M21.5 12L14.5 5"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="car-wash-section-4">
+                <div class="container">
+                    <div class="content">
+                        <div class="title-wrapper">
+                            <h2 class="title">跳脫線下經營限制，拓展數位客源通路</h2>
+                            <p class="sub-title">
+                                您的服務不只在站點現場<br />
+                                掌握數位客源，創造更穩定的成長動能
+                            </p>
+                        </div>
+                        <div class="area-wrapper">
+                            <h3 class="area-title">
+                                OpenHub 已與多個車主品牌合作，讓您的站點能被更多車主看見
+                            </h3>
+                            <div class="swiper marquee">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img
+                                            class="article-logo"
+                                            src="assets/images/carwash/carwash_brand_mytoyota.webp"
+                                            alt="toyota"
+                                        />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img
+                                            class="article-logo"
+                                            src="assets/images/carwash/carwash_brand_lexusplus.webp"
+                                            alt="lexus"
+                                        />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img
+                                            class="article-logo"
+                                            src="assets/images/carwash/carwash_brand_hotai.png"
+                                            alt="hotai"
+                                        />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img
+                                            class="article-logo"
+                                            src="assets/images/carwash/carwash_brand_mytoyota.webp"
+                                            alt="toyota"
+                                        />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img
+                                            class="article-logo"
+                                            src="assets/images/carwash/carwash_brand_lexusplus.webp"
+                                            alt="lexus"
+                                        />
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img
+                                            class="article-logo"
+                                            src="assets/images/carwash/carwash_brand_hotai.png"
+                                            alt="hotai"
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="car-wash-section-5">
+                <div class="container">
+                    <div class="content">
+                        <div class="title-wrapper">
+                            <h2 class="title">OpenHub<br />加速您的洗車服務數位化上架</h2>
+                            <p class="sub-title">以高效率、低成本接入數位通路</p>
+                            <div class="car-wash-kv-object"></div>
+                        </div>
+                        <div class="articles-wrapper">
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/carwash/carwash_digitalService_img_01.webp"
+                                    alt="carwash_digitalService_img_01"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">一次串接服務多個合作品牌與平台</h3>
+                                    <p class="article-text">
+                                        免去逐一洽談與多次開發的負擔，只需一次串接，即可加入跨平台服務生態圈，為站點帶來更穩定的客源成長。
+                                    </p>
+                                </div>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/carwash/carwash_digitalService_img_02.webp"
+                                    alt="carwash_digitalService_img_02"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">標準 API 與技術支援降低導入成本</h3>
+                                    <p class="article-text">
+                                        我們提供清晰 API
+                                        文件、標準流程與穩定介接，讓您能快速完成數位化上架。
+                                    </p>
+                                </div>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/carwash/carwash_digitalService_img_02.webp"
+                                    alt="carwash_digitalService_img_02"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">行銷推動與曝光主動觸及更多車主</h3>
+                                    <p class="article-text">
+                                        透過 OpenHub 與合作品牌的行銷活動、服務入口曝光與導流機制，
+                                        主動接觸更多車主，在數位場域中提升能見度與服務使用率。
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer bg-white-opacity">
+            <div class="container">
+                <div class="footer-wrapper">
+                    <div class="footer-logo">
+                        <h2><img src="assets/images/common/logo_openhub.png" alt="openHub" /></h2>
+                    </div>
+                    <div class="footer-content">
+                        <div class="footer-info">
+                            <div class="footer-info-area">
+                                <h3>車主客服</h3>
+                                <ul>
+                                    <li>
+                                        <svg
+                                            class="phone-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M19.2217 15.2682L16.6817 14.9782C16.0717 14.9082 15.4717 15.1182 15.0417 15.5482L13.2017 17.3882C10.3717 15.9482 8.05174 13.6382 6.61174 10.7982L8.46174 8.94819C8.89174 8.51819 9.10174 7.91819 9.03174 7.30819L8.74174 4.78819C8.62174 3.77819 7.77174 3.01819 6.75174 3.01819H5.02174C3.89174 3.01819 2.95174 3.95819 3.02174 5.08819C3.55174 13.6282 10.3817 20.4482 18.9117 20.9782C20.0417 21.0482 20.9817 20.1082 20.9817 18.9782V17.2482C20.9917 16.2382 20.2317 15.3882 19.2217 15.2682Z"
+                                            />
+                                        </svg>
+                                        客服專線 03-328-1907
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="clock-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2ZM15.55 15.8L11.47 13.29C11.17 13.11 10.99 12.79 10.99 12.44V7.75C11 7.34 11.34 7 11.75 7C12.16 7 12.5 7.34 12.5 7.75V12.2L16.34 14.51C16.7 14.73 16.82 15.2 16.6 15.56C16.38 15.91 15.91 16.02 15.55 15.8Z"
+                                                fill="#001E3C"
+                                            />
+                                        </svg>
+                                        周一至周五 09:00~18:00（國定假日除外）
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="footer-info-area">
+                                <h3>業務洽詢</h3>
+                                <ul>
+                                    <li>
+                                        <svg
+                                            class="phone-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M19.2217 15.2682L16.6817 14.9782C16.0717 14.9082 15.4717 15.1182 15.0417 15.5482L13.2017 17.3882C10.3717 15.9482 8.05174 13.6382 6.61174 10.7982L8.46174 8.94819C8.89174 8.51819 9.10174 7.91819 9.03174 7.30819L8.74174 4.78819C8.62174 3.77819 7.77174 3.01819 6.75174 3.01819H5.02174C3.89174 3.01819 2.95174 3.95819 3.02174 5.08819C3.55174 13.6282 10.3817 20.4482 18.9117 20.9782C20.0417 21.0482 20.9817 20.1082 20.9817 18.9782V17.2482C20.9917 16.2382 20.2317 15.3882 19.2217 15.2682Z"
+                                            />
+                                        </svg>
+                                        03-318-7722 # 2282
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="mail-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM19.6 8.25L13.06 12.34C12.41 12.75 11.59 12.75 10.94 12.34L4.4 8.25C4.15 8.09 4 7.82 4 7.53C4 6.86 4.73 6.46 5.3 6.81L12 11L18.7 6.81C19.27 6.46 20 6.86 20 7.53C20 7.82 19.85 8.09 19.6 8.25Z"
+                                            />
+                                        </svg>
+                                        sales@openhub.com.tw
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="location-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M12 2.16125C7.8 2.16125 4 5.38125 4 10.3613C4 13.5413 6.45 17.2813 11.34 21.5913C11.72 21.9213 12.29 21.9213 12.67 21.5913C17.55 17.2813 20 13.5413 20 10.3613C20 5.38125 16.2 2.16125 12 2.16125ZM12 12.1613C10.9 12.1613 10 11.2613 10 10.1613C10 9.06125 10.9 8.16125 12 8.16125C13.1 8.16125 14 9.06125 14 10.1613C14 11.2613 13.1 12.1613 12 12.1613Z"
+                                                fill="#001E3C"
+                                            />
+                                        </svg>
+                                        桃園市龜山區復興三路8號5樓
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <nav class="footer-nav">
+                            <div class="footer-nav-area">
+                                <h3>產品服務</h3>
+                                <ul>
+                                    <li><a href="charge.html">充電服務</a></li>
+                                    <li><a href="car-wash.html">洗車服務</a></li>
+                                    <li><a href="integration.html">串接架構</a></li>
+                                    <li><a href="serve-map.html">服務地圖</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-nav-area">
+                                <h3>用戶專區</h3>
+                                <ul>
+                                    <li><a href="customer-event.html">活動資訊</a></li>
+                                    <li><a href="customer-faq.html">常見問題</a></li>
+                                    <li><a href="customer-news.html">相關新聞</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-nav-area">
+                                <h3>關於品牌</h3>
+                                <ul>
+                                    <li><a href="about.html">關於我們</a></li>
+                                    <li><a href="contact.html">聯絡我們</a></li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="footer-copyright">
+                        <p>© 2025 Copyright - Smartdesign Technology</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div class="side-button">
+            <svg
+                class="flash-icon"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M6.64515 12.7519L13.443 4.20419C13.7879 3.7705 14.4773 4.13644 14.3114 4.66513L12.7039 9.7871C12.6028 10.1092 12.8434 10.4368 13.181 10.4368H16.9003C17.3295 10.4368 17.5592 10.9421 17.2771 11.2655L9.74714 19.8972C9.38365 20.3139 8.71267 19.9195 8.8999 19.3992L10.7592 14.2324C10.8764 13.9066 10.635 13.5631 10.2887 13.5631H7.03648C6.6179 13.5631 6.38461 13.0795 6.64515 12.7519Z"
+                />
+            </svg>
+            <p>聯絡<br />我們</p>
+        </div>
+        <script src="assets/js/jquery-3.6.0.min.js"></script>
+        <script src="assets/js/swiper-bundle.min.js"></script>
+        <script src="assets/js/lottie.min.js"></script>
+        <script src="assets/js/header.js"></script>
+        <script src="assets/js/car-wahs.js"></script>
+    </body>
+</html>

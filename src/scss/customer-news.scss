@@ -1,0 +1,13 @@
+@charset "UTF-8";
+
+@use "base/index" as *;
+
+@use "auto/reset";
+@use "auto/common_layout";
+
+@use "components/header";
+@use "components/footer";
+@use "components/side-button";
+@use "components/swiper";
+
+@use "page/customer-news";

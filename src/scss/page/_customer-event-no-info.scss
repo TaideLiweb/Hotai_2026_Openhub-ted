@@ -1,0 +1,100 @@
+@use "../base/index" as *;
+
+.customer-event-hero-section {
+    height: getVW(175, "mb");
+    @include media-breakpoint-up("md") {
+        height: getVW(365, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        height: 365px;
+    }
+    .hero-title {
+        text-align: center;
+        font-size: getVW(32, "mb");
+        @include media-breakpoint-up("md") {
+            font-size: getVW(72, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 72px;
+        }
+    }
+}
+
+// ── 無文章區塊 ─────────────────────────────────────────────────────
+.no-article-group {
+    height: getVW(400, "mb");
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    @include media-breakpoint-up("md") {
+        height: getVW(600, "pc");
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-content: center;
+    }
+    @include media-breakpoint-up("lg") {
+        height: 600px;
+    }
+    .no-article-img {
+        width: getVW(160, "mb");
+        height: getVW(160, "mb");
+        @include media-breakpoint-up("md") {
+            width: getVW(240, "pc");
+            height: getVW(240, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 240px;
+            height: 240px;
+        }
+        img {
+            width: 100%;
+        }
+    }
+    .no-article-title,
+    .no-article-text {
+        text-align: center;
+        line-height: 1.4;
+        font-weight: bold;
+        @include media-breakpoint-up("md") {
+            text-align: left;
+            line-height: 1.6;
+        }
+    }
+    .no-article-title {
+        margin-bottom: getVW(10, "mb");
+        font-size: getVW(28, "mb");
+        color: $color_blue_006EDC;
+        @include media-breakpoint-up("md") {
+            margin-bottom: getVW(10, "pc");
+            font-size: getVW(52, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            margin-bottom: 10px;
+            font-size: 52px;
+        }
+    }
+    .no-article-text {
+        font-size: getVW(18, "mb");
+        color: $color_black_001E3C;
+        @include media-breakpoint-up("md") {
+            font-size: getVW(32, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 32px;
+        }
+    }
+    .no-article-button {
+        margin-top: getVW(40, "mb");
+        @include media-breakpoint-up("md") {
+            width: 100%;
+            margin-top: getVW(60, "pc");
+            display: flex;
+            justify-content: center;
+        }
+        @include media-breakpoint-up("lg") {
+            margin-top: 60px;
+        }
+    }
+}

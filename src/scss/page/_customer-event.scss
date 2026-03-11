@@ -1,0 +1,335 @@
+@use "../base/index" as *;
+
+.customer-event-hero-section {
+    height: getVW(175, "mb");
+    @include media-breakpoint-up("md") {
+        height: getVW(365, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        height: 365px;
+    }
+    .hero-title {
+        text-align: center;
+        font-size: getVW(32, "mb");
+        @include media-breakpoint-up("md") {
+            font-size: getVW(72, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 72px;
+        }
+    }
+}
+
+// ── 無文章區塊 ─────────────────────────────────────────────────────
+.no-article-group {
+    height: getVW(400, "mb");
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    @include media-breakpoint-up("md") {
+        height: getVW(600, "pc");
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-content: center;
+    }
+    @include media-breakpoint-up("lg") {
+        height: 600px;
+    }
+    .no-article-img {
+        width: getVW(160, "mb");
+        height: getVW(160, "mb");
+        @include media-breakpoint-up("md") {
+            width: getVW(240, "pc");
+            height: getVW(240, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 240px;
+            height: 240px;
+        }
+        img {
+            width: 100%;
+        }
+    }
+    .no-article-title,
+    .no-article-text {
+        text-align: center;
+        line-height: 1.4;
+        font-weight: bold;
+        @include media-breakpoint-up("md") {
+            text-align: left;
+            line-height: 1.6;
+        }
+    }
+    .no-article-title {
+        margin-bottom: getVW(10, "mb");
+        font-size: getVW(28, "mb");
+        color: $color_blue_006EDC;
+        @include media-breakpoint-up("md") {
+            margin-bottom: getVW(10, "pc");
+            font-size: getVW(52, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            margin-bottom: 10px;
+            font-size: 52px;
+        }
+    }
+    .no-article-text {
+        font-size: getVW(18, "mb");
+        color: $color_black_001E3C;
+        @include media-breakpoint-up("md") {
+            font-size: getVW(32, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 32px;
+        }
+    }
+    .no-article-button {
+        margin-top: getVW(40, "mb");
+        @include media-breakpoint-up("md") {
+            width: 100%;
+            margin-top: getVW(60, "pc");
+            display: flex;
+            justify-content: center;
+        }
+        @include media-breakpoint-up("lg") {
+            margin-top: 60px;
+        }
+    }
+}
+
+// ── 區塊 ─────────────────────────────────────────────────────
+.article-section {
+    padding: 0;
+}
+
+// ── 標題 ─────────────────────────────────────────────────────
+.section-title-wrap {
+    text-align: center;
+    margin-bottom: getVW(32, "mb");
+
+    @include media-breakpoint-up("md") {
+        margin-bottom: getVW(48, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        margin-bottom: 48px;
+    }
+}
+
+.section-title {
+    font-size: getVW(28, "mb");
+    font-weight: 700;
+    color: $color_black_283764;
+
+    @include media-breakpoint-up("md") {
+        font-size: getVW(40, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 40px;
+    }
+}
+
+// ── Grid ─────────────────────────────────────────────────────
+.article-group {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: getVW(30, "mb");
+
+    @include media-breakpoint-up("md") {
+        grid-template-columns: repeat(3, 1fr);
+        gap: getVW(40, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 40px;
+    }
+}
+
+// ── 卡片 ─────────────────────────────────────────────────────
+.article-item {
+    height: getVW(312, "mb");
+    position: relative;
+    border-radius: getVW(20, "mb");
+    box-shadow:
+        20px 20px 34px 0px #c8ddf166,
+        -10px -6px 34px 0px #c8ddf126;
+
+    overflow: hidden;
+    @include media-breakpoint-up("md") {
+        height: getVW(564, "pc");
+        border-radius: getVW(20, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        height: 564px;
+        border-radius: 20px;
+    }
+}
+
+.article-img {
+    width: 100%;
+}
+.article-description {
+    height: 45%;
+    padding: getVW(12, "mb") getVW(16, "mb");
+    position: absolute;
+    bottom: 0;
+    line-height: 1.4;
+    background-color: $color_white_FFF;
+    border-radius: getVW(20, "mb") 0 0 0;
+    @include media-breakpoint-up("md") {
+        height: 50%;
+        padding: getVW(20, "pc");
+        line-height: 1.6;
+        border-radius: getVW(40, "pc") 0 0 0;
+    }
+    @include media-breakpoint-up("lg") {
+        padding: 20px;
+        border-radius: 40px 0 0 0;
+    }
+}
+
+.article-title {
+    font-size: getVW(18, "mb");
+    font-weight: bold;
+    margin-bottom: getVW(10, "mb");
+    @include media-breakpoint-up("md") {
+        font-size: getVW(32, "pc");
+        margin-bottom: getVW(10, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+}
+.article-date {
+    display: block;
+    color: $color_black_283764;
+    font-size: getVW(14, "mb");
+    margin-bottom: getVW(10, "mb");
+    @include media-breakpoint-up("md") {
+        font-size: getVW(20, "pc");
+        margin-bottom: getVW(10, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+}
+.article-more {
+    position: absolute;
+    bottom: getVW(20, "mb");
+    right: getVW(20, "mb");
+    display: flex;
+    align-items: center;
+    gap: getVW(4, "mb");
+    font-size: getVW(16, "mb");
+    color: $color_blue_006EDC;
+    text-decoration: none;
+    @include media-breakpoint-up("md") {
+        bottom: getVW(20, "pc");
+        right: getVW(20, "pc");
+        font-size: getVW(24, "pc");
+        gap: getVW(10, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        bottom: 20px;
+        right: 20px;
+        font-size: 24px;
+        gap: 10px;
+    }
+    .arrow-long-right-icon {
+        width: getVW(18, "mb");
+        height: getVW(18, "mb");
+        stroke: $color_blue_006EDC;
+        @include media-breakpoint-up("md") {
+            width: getVW(24, "pc");
+            height: getVW(24, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 24px;
+            height: 24px;
+        }
+    }
+}
+
+// ── 分頁 ─────────────────────────────────────────────────────
+.article-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: getVW(8, "mb");
+    margin-top: getVW(48, "mb");
+
+    @include media-breakpoint-up("md") {
+        gap: getVW(8, "pc");
+        margin-top: getVW(56, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 8px;
+        margin-top: 56px;
+    }
+    .article-pagination-list {
+        display: flex;
+        gap: getVW(10, "mb");
+        @include media-breakpoint-up("md") {
+            gap: getVW(10, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            gap: 8px;
+        }
+        li {
+            width: getVW(33, "mb");
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: getVW(16, "mb");
+            color: $color_black_283764E5;
+            cursor: pointer;
+            @include media-breakpoint-up("md") {
+                width: getVW(38, "pc");
+                font-size: getVW(24, "pc");
+            }
+            @include media-breakpoint-up("lg") {
+                width: 38px;
+                font-size: 24px;
+            }
+            &:hover,
+            &.active {
+                color: $color_blue_006EDC;
+            }
+        }
+    }
+    .article-pagination-prev,
+    .article-pagination-next {
+        width: getVW(30, "mb");
+        height: getVW(30, "mb");
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: $color_blue_006EDC;
+        border-radius: getVW(6, "mb");
+        @include media-breakpoint-up("md") {
+            width: getVW(62, "pc");
+            height: getVW(62, "pc");
+            border-radius: getVW(8, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 62px;
+            height: 62px;
+            border-radius: 8px;
+        }
+        svg {
+            width: getVW(18, "mb");
+            height: getVW(18, "mb");
+            stroke: $color_white_FFF;
+            @include media-breakpoint-up("md") {
+                width: getVW(24, "pc");
+                height: getVW(24, "pc");
+            }
+            @include media-breakpoint-up("lg") {
+                width: 24px;
+                height: 24px;
+            }
+        }
+    }
+}

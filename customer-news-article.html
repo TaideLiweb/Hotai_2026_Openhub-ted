@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="src/css/swiper.css" />
+        <link rel="stylesheet" href="src/css/customer-news-article.css" />
+    </head>
+    <body class="body-bg-color-F5FAFF">
+        <header class="header">
+            <div class="header-content">
+                <a class="header-logo" href="index.html">
+                    <img
+                        class="header-logo-img"
+                        src="assets/images/common/logo_openhub.png"
+                        alt="openHub"
+                    />
+                    <span class="header-logo-text">全方位出行漫遊</span>
+                </a>
+                <button type="button" class="header-hamburger">
+                    <span></span>
+                </button>
+                <nav class="header-nav">
+                    <ul>
+                        <li>
+                            <a class="header-nav-link" href="charge.html">充電</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="car-wash.html">洗車</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="integration.html">串接架構</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="serve-map.html">服務地圖</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link header-more-link active" href="#"
+                                >用戶專區
+                                <svg
+                                    class="arrow-down-icon"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M5 8.75958L10.5481 14.6159C11.3369 15.4486 12.663 15.4486 13.4519 14.6159L19 8.75958"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                    />
+                                </svg>
+                            </a>
+                            <ul>
+                                <li>
+                                    <a class="header-nav-link" href="customer-event.html"
+                                        >活動資訊</a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="header-nav-link" href="customer-faq.html">常見問題</a>
+                                </li>
+                                <li>
+                                    <a class="header-nav-link active" href="customer-news.html"
+                                        >相關新聞</a
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="about.html">關於我們</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="contact.html">聯絡我們</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <nav class="mobile-nav">
+            <svg
+                class="close-icon"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <rect
+                    x="6.87354"
+                    y="5.81281"
+                    width="16"
+                    height="1.5"
+                    rx="0.75"
+                    transform="rotate(45 6.87354 5.81281)"
+                />
+                <rect
+                    x="5.81299"
+                    y="17.1265"
+                    width="16"
+                    height="1.5"
+                    rx="0.75"
+                    transform="rotate(-45 5.81299 17.1265)"
+                />
+            </svg>
+            <ul>
+                <li>
+                    <a class="mobile-nav-link" href="charge.html">充電</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="car-wash.html">洗車</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="integration.html">串接架構</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="serve-map.html">服務地圖</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link mobile-more-link" href="#"
+                        >用戶專區
+                        <svg
+                            class="arrow-down-icon"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M5 8.75958L10.5481 14.6159C11.3369 15.4486 12.663 15.4486 13.4519 14.6159L19 8.75958"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                            />
+                        </svg>
+                    </a>
+                    <ul>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-event.html">活動資訊</a>
+                        </li>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-faq.html">常見問題</a>
+                        </li>
+                        <li>
+                            <a class="mobile-nav-link active" href="customer-news.html">相關新聞</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="about.html">關於我們</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="contact.html">聯絡我們</a>
+                </li>
+            </ul>
+        </nav>
+        <main>
+            <section class="news-article-section">
+                <div class="container">
+                    <!-- 麵包屑 -->
+                    <nav class="breadcrumb" aria-label="breadcrumb">
+                        <ol class="breadcrumb-list">
+                            <li class="breadcrumb-item">
+                                <a href="index.html">首頁</a>
+                            </li>
+                            <li class="breadcrumb-item">
+                                <a href="customer-news.html">相關新聞</a>
+                            </li>
+                            <li class="breadcrumb-item breadcrumb-current" aria-current="page">
+                                【串聯和泰集團價值鏈服務，OpenHub替電動車主帶來純電新生活】
+                            </li>
+                        </ol>
+                    </nav>
+
+                    <article class="news-article">
+                        <!-- 文章標頭 -->
+                        <header class="news-article-header">
+                            <h1 class="news-article-title">
+                                串聯和泰集團價值鏈服務，OpenHub替電動車主帶來純電新生活
+                            </h1>
+                            <div class="news-article-meta">
+                                <div class="news-article-date">
+                                    <svg
+                                        class="calendar-icon"
+                                        width="24"
+                                        height="24"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M16.8002 13.2H13.2002C12.5402 13.2 12.0002 13.74 12.0002 14.4L12.0002 18C12.0002 18.66 12.5402 19.2 13.2002 19.2H16.8002C17.4602 19.2 18.0002 18.66 18.0002 18V14.4C18.0002 13.74 17.4602 13.2 16.8002 13.2ZM16.8002 1.2V2.4L7.2002 2.4V1.2C7.2002 0.54 6.6602 0 6.0002 0C5.3402 0 4.8002 0.54 4.8002 1.2V2.4H3.6002C2.2682 2.4 1.2122 3.48 1.2122 4.8L1.2002 21.6C1.2002 22.92 2.2682 24 3.6002 24L20.4002 24C21.7202 24 22.8002 22.92 22.8002 21.6L22.8002 4.8C22.8002 3.48 21.7202 2.4 20.4002 2.4H19.2002V1.2C19.2002 0.54 18.6602 0 18.0002 0C17.3402 0 16.8002 0.54 16.8002 1.2ZM19.2002 21.6L4.8002 21.6C4.1402 21.6 3.6002 21.06 3.6002 20.4L3.6002 8.4L20.4002 8.4L20.4002 20.4C20.4002 21.06 19.8602 21.6 19.2002 21.6Z"
+                                            fill="#283764"
+                                            fill-opacity="0.9"
+                                        />
+                                    </svg>
+                                    <time datetime="2023-07-18">2023/7/18</time>
+                                </div>
+                                <div class="news-article-source-block">
+                                    <span class="news-article-source">文章引用自 U-CAR 網站</span>
+                                    <a
+                                        class="news-article-source-link"
+                                        href="#"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        原文連結
+                                        <svg
+                                            width="14"
+                                            height="14"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M18 13V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V8C3 7.46957 3.21071 6.96086 3.58579 6.58579C3.96086 6.21071 4.46957 6 5 6H11M15 3H21M21 3V9M21 3L10 14"
+                                                stroke="#006EDC"
+                                                stroke-width="1.5"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </header>
+
+                        <!-- 文章內容 -->
+                        <div class="news-article-body">
+                            <!-- 可複用內容模組 1：圖片 + 段落 -->
+                            <div class="news-article-content-block">
+                                <figure class="news-article-figure">
+                                    <img
+                                        src="assets/images/customer-news-article/customer-news-article_01.png"
+                                        alt="串聯和泰集團價值鏈服務，OpenHub替電動車主帶來純電新生活"
+                                    />
+                                </figure>
+
+                                <p class="news-article-text">
+                                    和泰集團藉由新世代電動車車款 Lexus RZ 450e 於 2023 年 5
+                                    月正式上市，同步推出充電漫遊服務「OpenHub」平臺，以 Lexus Plus
+                                    App 支援充電漫遊 All in One 整合功能，整合包含 Lexus 與 Toyota
+                                    據點的 DC 快充與 AC 慢充站，甚至也可透過 App 來直接啟用 U-POWER
+                                    等第三方充電站，不再需要下載其他各家第三方充電業者的
+                                    App，提供一站式的服務，讓車主在使用上更為便利。
+                                </p>
+                            </div>
+                            <!-- /.news-article-content-block -->
+
+                            <!-- 可複用內容模組 2：圖片（含說明）+ 標題 + 段落 -->
+                            <div class="news-article-content-block">
+                                <figure class="news-article-figure">
+                                    <img
+                                        src="assets/images/customer-news-article/customer-news-article_02.png"
+                                        alt="和泰車廠旁協助充電電動車車款 Lexus RZ 450e"
+                                    />
+                                    <figcaption class="news-article-figcaption">
+                                        和泰車廠旁協助充電電動車車款 Lexus RZ 450e 於 2023 年 5
+                                        月正式上市，可透過 Lexus Plus App 來直接啟用 U-POWER
+                                        等第三方充電站，不再需要下載其他各家第三方充電業者的 App。
+                                    </figcaption>
+                                </figure>
+
+                                <h2 class="news-article-heading">
+                                    除品牌車廠自有建置充電網，第三方充電業者也逐步強化環臺充電站密度
+                                </h2>
+
+                                <p class="news-article-text">
+                                    目前國內在地的電動車充電網，除了各家品牌車廠在經銷據點建置車主專屬的快慢充電設施外，許多第三方業者也持續在增加地點與提高
+                                    DC
+                                    快充站的密度，鼓勵電動車車主能更為便利的快充補電，大幅降低電動車使用者的里程焦慮。
+                                </p>
+
+                                <p class="news-article-text">
+                                    過去要使用第三方充電站，多半要下載各充電品牌的 App
+                                    來啟動充電樁，但卻會造成使用者必須在多個 App
+                                    內綁定支付方式，在各品牌的 App
+                                    介面間操作，也需應對各種不同的使用流程，甚至包含充電紀錄也難以統一查閱。
+                                </p>
+                            </div>
+                            <!-- /.news-article-content-block -->
+
+                            <!-- 可複用內容模組 3：圖片（含說明）+ 標題 + 文字 + 輪播 + 文字 -->
+                            <div class="news-article-content-block">
+                                <figure class="news-article-figure">
+                                    <img
+                                        src="assets/images/customer-news-article/customer-news-article_03.png"
+                                        alt="過去要使用第三方充電站，多半要下載各充電品牌的 App 來啟動充電樁"
+                                    />
+                                    <figcaption class="news-article-figcaption">
+                                        過去要使用第三方充電站，多半要下載各充電品牌的 App
+                                        來啟動充電樁，但卻會造成使用者必須在多個 App
+                                        內綁定支付方式，在各品牌的 App
+                                        介面間操作，也需應對各種不同的使用流程，甚至包含充電紀錄也難以統一查閱。
+                                    </figcaption>
+                                </figure>
+
+                                <h2 class="news-article-heading">
+                                    「OpenHub」跨平臺充電漫遊整合，讓使用者輕鬆切換啟用充電樁
+                                </h2>
+
+                                <p class="news-article-text mb-40">
+                                    而和泰集團推出的「OpenHub」平臺，則主要是一站式整合所有充電服務，透過與多個第三方充電站營運商的漫遊服務合作，讓使用者不必再每到一個充電站、就要下載
+                                    1 款 App，而是可以直接透過 Lexus Plus App，就能達成於 Lexus 與
+                                    Toyota
+                                    原廠據點啟用充電，也可以在外漫遊啟用多家第三方充電站的快/慢充電機樁。
+                                </p>
+
+                                <!-- 輪播 -->
+                                <div class="swiper news-article-swiper">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <img
+                                                src="assets/images/customer-news-article/customer-news-article_04.jpg"
+                                                alt="OpenHub App 介面 1"
+                                            />
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <img
+                                                src="assets/images/customer-news-article/customer-news-article_05.jpg"
+                                                alt="OpenHub App 介面 2"
+                                            />
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <img
+                                                src="assets/images/customer-news-article/customer-news-article_06.jpg"
+                                                alt="OpenHub App 介面 3"
+                                            />
+                                        </div>
+                                    </div>
+                                    <div class="swiper-button-wrapper">
+                                        <div class="swiper-button-prev">
+                                            <svg
+                                                class="arrow-short-left-icon"
+                                                width="24"
+                                                height="24"
+                                                viewBox="0 0 18 18"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M16.125 9L1.875 9M1.875 9L7.125 14.25M1.875 9L7.125 3.75"
+                                                    stroke-width="1.5"
+                                                    stroke-linecap="round"
+                                                    stroke-linejoin="round"
+                                                />
+                                            </svg>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                        <div class="swiper-button-next">
+                                            <svg
+                                                class="arrow-short-right-icon"
+                                                width="18"
+                                                height="18"
+                                                viewBox="0 0 18 18"
+                                                fill="none"
+                                                xmlns="http://www.w3.org/2000/svg"
+                                            >
+                                                <path
+                                                    d="M1.875 9L16.125 9M16.125 9L10.875 14.25M16.125 9L10.875 3.75"
+                                                    stroke-width="1.5"
+                                                    stroke-linecap="round"
+                                                    stroke-linejoin="round"
+                                                />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- /.swiper -->
+
+                                <p class="news-article-text">
+                                    「OpenHub」充電漫遊平臺的優勢，在於可直接於 App
+                                    的「充電站」中搜尋啟用所有目前已配合的第三方充電營運商。目前加入「OpenHub」充電漫遊平臺的第三方充電營運商品牌，分別有
+                                    U-POWER、EVALUE 華城、Noodoe、Acon-eco
+                                    擴展電能，還有和泰集團旗下的和泰智能，已可啟動包含站點及合作營運商超過
+                                    355 座快、慢充站點，以及 968
+                                    支以上充電樁的充電服務。未來還會陸續加入 iCharging 等品牌。
+                                </p>
+                            </div>
+                            <!-- /.news-article-content-block -->
+
+                            <!-- 可複用內容模組 4：輪播（含說明）+ 文字（左右兩欄） -->
+                            <div
+                                class="news-article-content-block news-article-content-block--2col"
+                            >
+                                <div class="news-article-col-media">
+                                    <div class="swiper news-article-swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <figure class="news-article-figure">
+                                                    <img
+                                                        src="assets/images/customer-news-article/customer-news-article_07.png"
+                                                        alt="OpenHub App 充電站介面"
+                                                    />
+                                                    <figcaption class="news-article-figcaption">
+                                                        「OpenHub」充電漫遊平臺的優勢，在於可直接於
+                                                        App
+                                                        的「充電站」中搜尋啟用所有目前已配合的第三方充電營運商。
+                                                    </figcaption>
+                                                </figure>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <figure class="news-article-figure">
+                                                    <img
+                                                        src="assets/images/customer-news-article/customer-news-article_07.png"
+                                                        alt="OpenHub App 充電站介面 2"
+                                                    />
+                                                    <figcaption class="news-article-figcaption">
+                                                        目前加入「OpenHub」充電漫遊平臺的第三方充電營運商品牌，分別有
+                                                        U-POWER、EVALUE 華城、Noodoe 等。
+                                                    </figcaption>
+                                                </figure>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-button-wrapper">
+                                            <div class="swiper-button-prev">
+                                                <svg
+                                                    class="arrow-short-left-icon"
+                                                    width="24"
+                                                    height="24"
+                                                    viewBox="0 0 18 18"
+                                                    fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg"
+                                                >
+                                                    <path
+                                                        d="M16.125 9L1.875 9M1.875 9L7.125 14.25M1.875 9L7.125 3.75"
+                                                        stroke-width="1.5"
+                                                        stroke-linecap="round"
+                                                        stroke-linejoin="round"
+                                                    />
+                                                </svg>
+                                            </div>
+                                            <div class="swiper-pagination"></div>
+                                            <div class="swiper-button-next">
+                                                <svg
+                                                    class="arrow-short-right-icon"
+                                                    width="18"
+                                                    height="18"
+                                                    viewBox="0 0 18 18"
+                                                    fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg"
+                                                >
+                                                    <path
+                                                        d="M1.875 9L16.125 9M16.125 9L10.875 14.25M16.125 9L10.875 3.75"
+                                                        stroke-width="1.5"
+                                                        stroke-linecap="round"
+                                                        stroke-linejoin="round"
+                                                    />
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- /.swiper -->
+                                </div>
+
+                                <div class="news-article-col-text">
+                                    <h2 class="news-article-heading">
+                                        採用「OpenHub」平臺之 Lexus Plus App，整合相當多元車主服務
+                                    </h2>
+                                    <p class="news-article-text">
+                                        使用「OpenHub」平臺的 Lexus Plus
+                                        App，除了在充電紀錄與支付上可跨平臺統一整合，在使用上也可直接查詢愛車維修履歷，並且包含新車與維修據點的查詢、車主專屬的尊榮優惠，還有包含即時路況、停車場、etag
+                                        通行費紀錄等查詢都可在 App
+                                        中一目了然，甚至包含道路救援的協助、Lexus
+                                        許多尊榮車主喜愛的高爾夫球場據點等，都是能在同一個 App
+                                        中一站式完成所有資訊的掌握，方便車主們全方位掌握駕車大小事與相關周遭的服務。
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- /.news-article-content-block -->
+
+                            <!-- 可複用內容模組 5：文字 + 圖片（含說明）（左文右圖，反向） -->
+                            <div
+                                class="news-article-content-block news-article-content-block--2col"
+                            >
+                                <div class="news-article-col-text">
+                                    <h2 class="news-article-heading">
+                                        只需一組會員帳號，可透過和泰 Pay 累積和泰
+                                        Points、直接兌換充電金
+                                    </h2>
+                                    <p class="news-article-text">
+                                        而採用「OpenHub」充電漫遊平臺的 Lexus Plus
+                                        App，其優勢不只是充電漫遊服務的便利性，也同步整合和泰會員，只要
+                                        1 組帳號，就可以串連所有和泰價值鏈的服務，使用信用卡完成和泰
+                                        Pay 綁訂，消費就可以累積和泰
+                                        Points，點數不僅可以兌換商品，還可以直接兌換充電金，提供電動車主更便捷的電動新生活。
+                                    </p>
+                                </div>
+
+                                <div class="news-article-col-media">
+                                    <figure class="news-article-figure">
+                                        <img
+                                            src="assets/images/customer-news-article/customer-news-article_08.png"
+                                            alt="使用信用卡完成和泰 Pay 綁訂示意圖"
+                                        />
+                                        <figcaption class="news-article-figcaption">
+                                            使用信用卡完成和泰 Pay 綁訂，消費就可以累積和泰
+                                            Points，點數不僅可以兌換商品，還可以直接兌換充電金。
+                                        </figcaption>
+                                    </figure>
+                                </div>
+                            </div>
+                            <!-- /.news-article-content-block -->
+
+                            <!-- 可複用內容模組 6：2欄 + 全寬段落 + 全寬大圖（同一 block） -->
+                            <div class="news-article-content-block">
+                                <div class="news-article-content-block--2col mb-40">
+                                    <div class="news-article-col-media">
+                                        <figure class="news-article-figure">
+                                            <img
+                                                src="assets/images/customer-news-article/customer-news-article_09.jpg"
+                                                alt="和泰集團相關服務 App 列表"
+                                            />
+                                            <figcaption class="news-article-figcaption">
+                                                「OpenHub」充電漫遊平臺的優勢，在於可直接於 App
+                                                的「充電站」中搜尋啟用所有目前已配合的第三方充電營運商。
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+
+                                    <div class="news-article-col-text">
+                                        <h2 class="news-article-heading">
+                                            「OpenHub」串聯多元和泰集團價值鍵服務，輕鬆擁抱純電新生活
+                                        </h2>
+                                        <p class="news-article-text">
+                                            除和泰 Points
+                                            可直接兌換充電金，透過同一組和泰集團帳號，可以瀏覽 Lexus
+                                            車款回廠保養等消費中累積和泰 Points，或在如 yoxi
+                                            計程車叫車、HOTAI 購電商平台、Toyota 及 Lexus CPO
+                                            認證二手車、Toyota 新車智慧、還有 Drive+ Link
+                                            車聯網等服務的優惠折抵。
+                                        </p>
+                                        <p class="news-article-text">
+                                            而且透過和泰集團 1
+                                            組帳號，配合綁定和泰信聯名信用卡，包括 yoxi 叫車、iRent
+                                            租車、HOTAi 購電車商購物等，還可享有最高 12%和泰 Points
+                                            回饋。等於不用填充充電的迫切需求，或者是對更多相關移動與購物服務的需求，一站式的支付與紀錄整合，都讓電動車使用者能更加便利的擁抱純電新生活。
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <p class="news-article-text mb-40">
+                                    整體而言，在納入「OpenHub」充電漫遊平台後，透過幫電動車車主在充電時順道下載多個
+                                    App
+                                    的「陷門」已大幅降低，包含多家充電站資訊查詢的整合，都有充電漫遊的流程，都不像以前需要不斷下載各全家充電
+                                    App
+                                    的介面，並且完成多次的支付綁定。而且對使用者而言，最吸引人之處則可以串連所有和泰集團價值鍵的服務，不論是純電移動遊記的輕鬆回應，或者是對更多相關移動與購物服務的需求，一站式的支付與紀錄整合，都讓電動車使用者能更加便利的擁抱純電新生活。
+                                </p>
+
+                                <figure class="news-article-figure mb-0">
+                                    <img
+                                        src="assets/images/customer-news-article/customer-news-article_10.png"
+                                        alt="U-POWER 充電站實景"
+                                    />
+                                </figure>
+                            </div>
+                            <!-- /.news-article-content-block -->
+                        </div>
+                        <!-- /.news-article-body -->
+
+                        <!-- 上下篇導覽 -->
+                        <nav class="news-article-pagination" aria-label="上下篇文章">
+                            <a class="news-article-pagination-prev" href="#">
+                                <svg
+                                    class="arrow-short-left-icon"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 18 18"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M16.125 9L1.875 9M1.875 9L7.125 14.25M1.875 9L7.125 3.75"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    ></path>
+                                </svg>
+                                上篇文章
+                            </a>
+                            <a class="news-article-pagination-next" href="#">
+                                下篇文章
+                                <svg
+                                    class="arrow-short-right-icon"
+                                    width="18"
+                                    height="18"
+                                    viewBox="0 0 18 18"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M1.875 9L16.125 9M16.125 9L10.875 14.25M16.125 9L10.875 3.75"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    ></path>
+                                </svg>
+                            </a>
+                        </nav>
+                        <!-- 返回按鈕 -->
+
+                        <div class="news-article-actions">
+                            <a href="customer-news.html" class="button">
+                                <div class="button-full-border"></div>
+                                <svg
+                                    class="arrow-long-right-icon"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    style="transform: scaleX(-1)"
+                                >
+                                    <path
+                                        d="M2.5 12L21.5 12M21.5 12L14.5 19M21.5 12L14.5 5"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                                <span class="button-text">返回列表</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-wrapper">
+                    <div class="footer-logo">
+                        <h2><img src="assets/images/common/logo_openhub.png" alt="openHub" /></h2>
+                    </div>
+                    <div class="footer-content">
+                        <div class="footer-info">
+                            <div class="footer-info-area">
+                                <h3>車主客服</h3>
+                                <ul>
+                                    <li>
+                                        <svg
+                                            class="phone-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M19.2217 15.2682L16.6817 14.9782C16.0717 14.9082 15.4717 15.1182 15.0417 15.5482L13.2017 17.3882C10.3717 15.9482 8.05174 13.6382 6.61174 10.7982L8.46174 8.94819C8.89174 8.51819 9.10174 7.91819 9.03174 7.30819L8.74174 4.78819C8.62174 3.77819 7.77174 3.01819 6.75174 3.01819H5.02174C3.89174 3.01819 2.95174 3.95819 3.02174 5.08819C3.55174 13.6282 10.3817 20.4482 18.9117 20.9782C20.0417 21.0482 20.9817 20.1082 20.9817 18.9782V17.2482C20.9917 16.2382 20.2317 15.3882 19.2217 15.2682Z"
+                                            />
+                                        </svg>
+                                        客服專線 03-328-1907
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="clock-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2ZM15.55 15.8L11.47 13.29C11.17 13.11 10.99 12.79 10.99 12.44V7.75C11 7.34 11.34 7 11.75 7C12.16 7 12.5 7.34 12.5 7.75V12.2L16.34 14.51C16.7 14.73 16.82 15.2 16.6 15.56C16.38 15.91 15.91 16.02 15.55 15.8Z"
+                                                fill="#001E3C"
+                                            />
+                                        </svg>
+                                        周一至周五 09:00~18:00（國定假日除外）
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="footer-info-area">
+                                <h3>業務洽詢</h3>
+                                <ul>
+                                    <li>
+                                        <svg
+                                            class="phone-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M19.2217 15.2682L16.6817 14.9782C16.0717 14.9082 15.4717 15.1182 15.0417 15.5482L13.2017 17.3882C10.3717 15.9482 8.05174 13.6382 6.61174 10.7982L8.46174 8.94819C8.89174 8.51819 9.10174 7.91819 9.03174 7.30819L8.74174 4.78819C8.62174 3.77819 7.77174 3.01819 6.75174 3.01819H5.02174C3.89174 3.01819 2.95174 3.95819 3.02174 5.08819C3.55174 13.6282 10.3817 20.4482 18.9117 20.9782C20.0417 21.0482 20.9817 20.1082 20.9817 18.9782V17.2482C20.9917 16.2382 20.2317 15.3882 19.2217 15.2682Z"
+                                            />
+                                        </svg>
+                                        03-318-7722 # 2282
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="mail-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM19.6 8.25L13.06 12.34C12.41 12.75 11.59 12.75 10.94 12.34L4.4 8.25C4.15 8.09 4 7.82 4 7.53C4 6.86 4.73 6.46 5.3 6.81L12 11L18.7 6.81C19.27 6.46 20 6.86 20 7.53C20 7.82 19.85 8.09 19.6 8.25Z"
+                                            />
+                                        </svg>
+                                        sales@openhub.com.tw
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="location-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M12 2.16125C7.8 2.16125 4 5.38125 4 10.3613C4 13.5413 6.45 17.2813 11.34 21.5913C11.72 21.9213 12.29 21.9213 12.67 21.5913C17.55 17.2813 20 13.5413 20 10.3613C20 5.38125 16.2 2.16125 12 2.16125ZM12 12.1613C10.9 12.1613 10 11.2613 10 10.1613C10 9.06125 10.9 8.16125 12 8.16125C13.1 8.16125 14 9.06125 14 10.1613C14 11.2613 13.1 12.1613 12 12.1613Z"
+                                                fill="#001E3C"
+                                            />
+                                        </svg>
+                                        桃園市龜山區復興三路8號5樓
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <nav class="footer-nav">
+                            <div class="footer-nav-area">
+                                <h3>產品服務</h3>
+                                <ul>
+                                    <li><a href="charge.html">充電服務</a></li>
+                                    <li><a href="car-wash.html">洗車服務</a></li>
+                                    <li><a href="integration.html">串接架構</a></li>
+                                    <li><a href="serve-map.html">服務地圖</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-nav-area">
+                                <h3>用戶專區</h3>
+                                <ul>
+                                    <li><a href="customer-event.html">活動資訊</a></li>
+                                    <li><a href="customer-faq.html">常見問題</a></li>
+                                    <li><a href="customer-news.html">相關新聞</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-nav-area">
+                                <h3>關於品牌</h3>
+                                <ul>
+                                    <li><a href="about.html">關於我們</a></li>
+                                    <li><a href="contact.html">聯絡我們</a></li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="footer-copyright">
+                        <p>© 2025 Copyright - Smartdesign Technology</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div class="side-button">
+            <svg
+                class="flash-icon"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M6.64515 12.7519L13.443 4.20419C13.7879 3.7705 14.4773 4.13644 14.3114 4.66513L12.7039 9.7871C12.6028 10.1092 12.8434 10.4368 13.181 10.4368H16.9003C17.3295 10.4368 17.5592 10.9421 17.2771 11.2655L9.74714 19.8972C9.38365 20.3139 8.71267 19.9195 8.8999 19.3992L10.7592 14.2324C10.8764 13.9066 10.635 13.5631 10.2887 13.5631H7.03648C6.6179 13.5631 6.38461 13.0795 6.64515 12.7519Z"
+                />
+            </svg>
+            <p>聯絡<br />我們</p>
+        </div>
+        <script src="assets/js/jquery-3.6.0.min.js"></script>
+        <script src="assets/js/swiper-bundle.min.js"></script>
+        <script src="assets/js/header.js"></script>
+        <script src="assets/js/customer-news-article.js"></script>
+    </body>
+</html>

@@ -1,0 +1,62 @@
+@use "../base/index" as *;
+
+// ── 麵包屑 ────────────────────────────────────────────────────
+.breadcrumb-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: getVW(20, "mb");
+    padding: 0;
+    list-style: none;
+
+    @include media-breakpoint-up("md") {
+        margin-bottom: getVW(20, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        margin-bottom: 20px;
+    }
+}
+
+.breadcrumb-item {
+    display: flex;
+    align-items: center;
+    font-size: getVW(18, "mb");
+    line-height: 1.8;
+    color: $color_black_283764E5;
+
+    @include media-breakpoint-up("md") {
+        font-size: getVW(16, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 16px;
+    }
+
+    // 分隔符 /（每項後面加，最後一項除外）
+    &:not(:last-child)::after {
+        content: "/";
+        margin: 0 getVW(10, "mb");
+        color: $color_black_283764;
+        opacity: 0.5;
+
+        @include media-breakpoint-up("md") {
+            margin: 0 getVW(10, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            margin: 0 10px;
+        }
+    }
+
+    a {
+        color: $color_black_283764E5;
+        text-decoration: none;
+    }
+
+    &.breadcrumb-current {
+        color: $color_black_001E3C;
+
+        @include media-breakpoint-up("md") {
+            max-width: 100%;
+            white-space: normal;
+        }
+    }
+}

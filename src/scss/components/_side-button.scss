@@ -1,0 +1,50 @@
+@use "../base/index" as *;
+.side-button {
+    width: getVW(60, "mb");
+    height: getVW(60, "mb");
+    position: fixed;
+    bottom: getVW(40, "mb");
+    right: getVW(10, "mb");
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    border-radius: 50%;
+    background: linear-gradient(180deg, $color_blue_006EDC 0%, $color_blue_004196 100%);
+    @include media-breakpoint-up("md") {
+        width: getVW(90, "pc");
+        height: getVW(90, "pc");
+        right: getVW(20, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        width: 90px;
+        height: 90px;
+        right: 20px;
+    }
+    .flash-icon {
+        width: getVW(20, "mb");
+        height: getVW(20, "mb");
+        fill: $color_green_78FAD2;
+        @include media-breakpoint-up("md") {
+            width: getVW(32, "pc");
+            height: getVW(32, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 32px;
+            height: 32px;
+        }
+    }
+    p {
+        line-height: 1.2;
+        font-weight: bold;
+        font-size: getVW(14, "mb");
+        color: $color_white_FFF;
+        @include media-breakpoint-up("md") {
+            font-size: getVW(20, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 20px;
+        }
+    }
+}

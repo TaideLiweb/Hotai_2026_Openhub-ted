@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="src/css/charge.css" />
+    </head>
+    <body class="body-bg-image-floor-1">
+        <header class="header">
+            <div class="header-content">
+                <a class="header-logo" href="index.html">
+                    <img
+                        class="header-logo-img"
+                        src="assets/images/common/logo_openhub.png"
+                        alt="openHub"
+                    />
+                    <span class="header-logo-text">全方位出行漫遊</span>
+                </a>
+                <button type="button" class="header-hamburger">
+                    <span></span>
+                </button>
+                <nav class="header-nav">
+                    <ul>
+                        <li>
+                            <a class="header-nav-link active" href="charge.html">充電</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="car-wash.html">洗車</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="integration.html">串接架構</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="serve-map.html">服務地圖</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link header-more-link" href="#"
+                                >用戶專區
+                                <svg
+                                    class="arrow-down-icon"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M5 8.75958L10.5481 14.6159C11.3369 15.4486 12.663 15.4486 13.4519 14.6159L19 8.75958"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                    />
+                                </svg>
+                            </a>
+                            <ul>
+                                <li>
+                                    <a class="header-nav-link" href="customer-event.html"
+                                        >活動資訊</a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="header-nav-link" href="customer-faq.html">常見問題</a>
+                                </li>
+                                <li>
+                                    <a class="header-nav-link" href="customer-news.html"
+                                        >相關新聞</a
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="about.html">關於我們</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="contact.html">聯絡我們</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <nav class="mobile-nav">
+            <svg
+                class="close-icon"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <rect
+                    x="6.87354"
+                    y="5.81281"
+                    width="16"
+                    height="1.5"
+                    rx="0.75"
+                    transform="rotate(45 6.87354 5.81281)"
+                />
+                <rect
+                    x="5.81299"
+                    y="17.1265"
+                    width="16"
+                    height="1.5"
+                    rx="0.75"
+                    transform="rotate(-45 5.81299 17.1265)"
+                />
+            </svg>
+            <ul>
+                <li>
+                    <a class="mobile-nav-link active" href="charge.html">充電</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="car-wash.html">洗車</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="integration.html">串接架構</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="serve-map.html">服務地圖</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link mobile-more-link" href="#"
+                        >用戶專區
+                        <svg
+                            class="arrow-down-icon"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M5 8.75958L10.5481 14.6159C11.3369 15.4486 12.663 15.4486 13.4519 14.6159L19 8.75958"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                            />
+                        </svg>
+                    </a>
+                    <ul>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-event.html">活動資訊</a>
+                        </li>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-faq.html">常見問題</a>
+                        </li>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-news.html">相關新聞</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="about.html">關於我們</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="contact.html">聯絡我們</a>
+                </li>
+            </ul>
+        </nav>
+        <main>
+            <section class="hero-section charge-hero-section">
+                <div class="container">
+                    <div class="hero-section-content">
+                        <div>
+                            <div class="hero-title-wrapper">
+                                <h1 class="hero-title">
+                                    一次串接漫遊<span class="break-line-mb"></span
+                                    ><span class="color-006EDC">充電生態圈</span>
+                                </h1>
+                                <p class="hero-subtitle">
+                                    無痛打造充電應用服務＆提升充電設備稼動率
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="charge-kv-bg">
+                <div class="charge-kv-bg-wrapper">
+                    <div class="charge-kv-object"></div>
+                </div>
+            </div>
+            <section class="charge-section-1">
+                <div class="container">
+                    <div class="content">
+                        <div class="title-wrapper">
+                            <h2 class="title">串接充電服務困境</h2>
+                        </div>
+                        <div class="card-wrapper">
+                            <div class="card-item">
+                                <h3 class="card-title">充電服務應用商</h3>
+                                <div class="articles-wrapper">
+                                    <article class="article-item">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/charge/charge_difficult_icon_01.png"
+                                            alt="index_feature_charge_icon_01"
+                                        />
+                                        <p class="article-text">
+                                            與充電業者合作反覆串接<span class="break-line-pc"></span
+                                            >耗時又耗力！
+                                        </p>
+                                    </article>
+                                    <article class="article-item">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/charge/charge_difficult_icon_02.png"
+                                            alt="index_feature_charge_icon_01"
+                                        />
+                                        <p class="article-text">
+                                            用戶找不到理想充電場域<span class="break-line-pc"></span
+                                            >APP跳離率高！
+                                        </p>
+                                    </article>
+                                    <article class="article-item">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/charge/charge_difficult_icon_03.png"
+                                            alt="index_feature_charge_icon_01"
+                                        />
+                                        <p class="article-text">
+                                            各家充電樁串接規格不一<span class="break-line-pc"></span
+                                            >維護困難又吃力！
+                                        </p>
+                                    </article>
+                                </div>
+                            </div>
+                            <div class="card-item">
+                                <h3 class="card-title">充電服務供應商</h3>
+                                <div class="articles-wrapper">
+                                    <article class="article-item">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/charge/charge_difficult_icon_04.png"
+                                            alt="index_feature_charge_icon_01"
+                                        />
+                                        <p class="article-text">
+                                            串接多次應用端、多次測試<span
+                                                class="break-line-pc"
+                                            ></span
+                                            >耗時又耗力
+                                        </p>
+                                    </article>
+                                    <article class="article-item">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/charge/charge_difficult_icon_05.png"
+                                            alt="index_feature_charge_icon_01"
+                                        />
+                                        <p class="article-text">缺乏銷售通路<br />用戶成長緩慢</p>
+                                    </article>
+                                    <article class="article-item">
+                                        <img
+                                            class="article-img"
+                                            src="assets/images/charge/charge_difficult_icon_06.png"
+                                            alt="index_feature_charge_icon_01"
+                                        />
+                                        <p class="article-text">
+                                            充電服務應用渠道侷限<span class="break-line-pc"></span
+                                            >設備稼動率低落
+                                        </p>
+                                    </article>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="charge-section-2">
+                <div class="container">
+                    <div class="content">
+                        <div class="title-wrapper">
+                            <h2 class="title">OpenHub的解決方案</h2>
+                            <p class="sub-title">
+                                我們提供資源整合技術，不論應用商或供應商，只需單次串接，即可共享品牌通路及充電資源<br />
+                                並提供行銷、金流、發票等多元模組，可因應不同需求彈性客製。
+                            </p>
+                        </div>
+                        <div class="articles-wrapper">
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/charge/charge_solution_img_01.png"
+                                    alt="index_feature_charge_icon_01"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">多種串接模式</h3>
+                                    <p class="article-text">
+                                        提供標準API、SDK、UI Sample等多種串接模式
+                                    </p>
+                                </div>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/charge/charge_solution_img_02.png"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">彈性模組</h3>
+                                    <p class="article-text">技術模組化<br />依需求彈性客製</p>
+                                </div>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/charge/charge_solution_img_03.png"
+                                    alt="index_feature_charge_icon_03"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">多能行銷模組</h3>
+                                    <p class="article-text">
+                                        具備優惠券與充電金等<br />行銷模組，輕鬆拓展獲客管道
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="charge-section-3">
+                <div class="container">
+                    <div class="content">
+                        <div class="title-wrapper">
+                            <h2 class="title">為企業創造之價值</h2>
+                        </div>
+                        <div class="articles-wrapper">
+                            <article class="article-item">
+                                <img
+                                    class="article-icon"
+                                    src="assets/images/charge/charge_value_icon_01.png"
+                                    alt="charge_value_icon_01"
+                                />
+                                <p class="article-text">大幅降低充電服務兩端談判時間、串接成本</p>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-icon"
+                                    src="assets/images/charge/charge_value_icon_02.png"
+                                    alt="charge_value_icon_02"
+                                />
+                                <p class="article-text">
+                                    解決多介面串接複雜問題，單一介面快速、簡單！
+                                </p>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-icon"
+                                    src="assets/images/charge/charge_value_icon_03.png"
+                                    alt="charge_value_icon_03"
+                                />
+                                <p class="article-text">持續加入充電品牌共享環境正循環</p>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-icon"
+                                    src="assets/images/charge/charge_value_icon_04.png"
+                                    alt="charge_value_icon_04"
+                                />
+                                <p class="article-text">
+                                    提供優惠券、充電金等行銷模組，主動出擊接觸用戶，搭配品牌應用服務，提升品牌曝光度
+                                </p>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-icon"
+                                    src="assets/images/charge/charge_value_icon_05.png"
+                                    alt="charge_value_icon_05"
+                                />
+                                <p class="article-text">
+                                    專業標準OCPI串接技術諮詢、測試驗證與技術支援
+                                </p>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-icon"
+                                    src="assets/images/charge/charge_value_icon_06.png"
+                                    alt="charge_value_icon_06"
+                                />
+                                <p class="article-text">充電樁管理平台與OCPI的服務器建置</p>
+                            </article>
+                        </div>
+                        <div class="button-wrapper">
+                            <button class="button">
+                                <!-- <div class="button-full-border"></div> -->
+                                <span class="button-text">了解洗車服務</span>
+                                <svg
+                                    class="arrow-long-right-icon"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M2.5 12L21.5 12M21.5 12L14.5 19M21.5 12L14.5 5"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="charge-section-4">
+                <div class="container">
+                    <div class="content">
+                        <div class="title-wrapper">
+                            <h2 class="title">OpenHub 營運政策</h2>
+                        </div>
+                        <div class="articles-wrapper">
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/charge/charge_policy_img_01.png"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">僅提供串接服務</h3>
+                                    <p class="article-text">不經營會員用戶，與夥伴合作不競爭</p>
+                                </div>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/charge/charge_policy_img_02.png"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">注意資安</h3>
+                                    <p class="article-text">保護客戶隱私及營運數據</p>
+                                </div>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/charge/charge_policy_img_02.png"
+                                />
+                                <div class="article-description">
+                                    <h3 class="article-title">打造共享電能</h3>
+                                    <p class="article-text">
+                                        以開放態度經營 充電環境<br />獲利非第一考量
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="charge-section-5">
+                <div class="container">
+                    <div class="content">
+                        <div class="title-wrapper">
+                            <h2 class="title">創造更多可能</h2>
+                        </div>
+                        <div class="articles-wrapper">
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/charge/charge_possible_img_01.png"
+                                    alt="charge_possible_img_01"
+                                />
+                                <p class="article-text">
+                                    加入OpenHub漫遊服務<br />豐富完整充電生態資源
+                                </p>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/charge/charge_possible_img_02.png"
+                                    alt="charge_possible_img_02"
+                                />
+                                <p class="article-text">
+                                    加入OpenHub漫遊服務<br />豐富完整充電生態資源
+                                </p>
+                            </article>
+                            <article class="article-item">
+                                <img
+                                    class="article-bg"
+                                    src="assets/images/charge/charge_possible_img_03.png"
+                                    alt="charge_possible_img_03"
+                                />
+                                <p class="article-text">充電站整合規劃<br />（第三方合作）</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer bg-white-opacity">
+            <div class="container">
+                <div class="footer-wrapper">
+                    <div class="footer-logo">
+                        <h2><img src="assets/images/common/logo_openhub.png" alt="openHub" /></h2>
+                    </div>
+                    <div class="footer-content">
+                        <div class="footer-info">
+                            <div class="footer-info-area">
+                                <h3>車主客服</h3>
+                                <ul>
+                                    <li>
+                                        <svg
+                                            class="phone-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M19.2217 15.2682L16.6817 14.9782C16.0717 14.9082 15.4717 15.1182 15.0417 15.5482L13.2017 17.3882C10.3717 15.9482 8.05174 13.6382 6.61174 10.7982L8.46174 8.94819C8.89174 8.51819 9.10174 7.91819 9.03174 7.30819L8.74174 4.78819C8.62174 3.77819 7.77174 3.01819 6.75174 3.01819H5.02174C3.89174 3.01819 2.95174 3.95819 3.02174 5.08819C3.55174 13.6282 10.3817 20.4482 18.9117 20.9782C20.0417 21.0482 20.9817 20.1082 20.9817 18.9782V17.2482C20.9917 16.2382 20.2317 15.3882 19.2217 15.2682Z"
+                                            />
+                                        </svg>
+                                        客服專線 03-328-1907
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="clock-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2ZM15.55 15.8L11.47 13.29C11.17 13.11 10.99 12.79 10.99 12.44V7.75C11 7.34 11.34 7 11.75 7C12.16 7 12.5 7.34 12.5 7.75V12.2L16.34 14.51C16.7 14.73 16.82 15.2 16.6 15.56C16.38 15.91 15.91 16.02 15.55 15.8Z"
+                                                fill="#001E3C"
+                                            />
+                                        </svg>
+                                        周一至周五 09:00~18:00（國定假日除外）
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="footer-info-area">
+                                <h3>業務洽詢</h3>
+                                <ul>
+                                    <li>
+                                        <svg
+                                            class="phone-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M19.2217 15.2682L16.6817 14.9782C16.0717 14.9082 15.4717 15.1182 15.0417 15.5482L13.2017 17.3882C10.3717 15.9482 8.05174 13.6382 6.61174 10.7982L8.46174 8.94819C8.89174 8.51819 9.10174 7.91819 9.03174 7.30819L8.74174 4.78819C8.62174 3.77819 7.77174 3.01819 6.75174 3.01819H5.02174C3.89174 3.01819 2.95174 3.95819 3.02174 5.08819C3.55174 13.6282 10.3817 20.4482 18.9117 20.9782C20.0417 21.0482 20.9817 20.1082 20.9817 18.9782V17.2482C20.9917 16.2382 20.2317 15.3882 19.2217 15.2682Z"
+                                            />
+                                        </svg>
+                                        03-318-7722 # 2282
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="mail-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM19.6 8.25L13.06 12.34C12.41 12.75 11.59 12.75 10.94 12.34L4.4 8.25C4.15 8.09 4 7.82 4 7.53C4 6.86 4.73 6.46 5.3 6.81L12 11L18.7 6.81C19.27 6.46 20 6.86 20 7.53C20 7.82 19.85 8.09 19.6 8.25Z"
+                                            />
+                                        </svg>
+                                        sales@openhub.com.tw
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="location-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M12 2.16125C7.8 2.16125 4 5.38125 4 10.3613C4 13.5413 6.45 17.2813 11.34 21.5913C11.72 21.9213 12.29 21.9213 12.67 21.5913C17.55 17.2813 20 13.5413 20 10.3613C20 5.38125 16.2 2.16125 12 2.16125ZM12 12.1613C10.9 12.1613 10 11.2613 10 10.1613C10 9.06125 10.9 8.16125 12 8.16125C13.1 8.16125 14 9.06125 14 10.1613C14 11.2613 13.1 12.1613 12 12.1613Z"
+                                                fill="#001E3C"
+                                            />
+                                        </svg>
+                                        桃園市龜山區復興三路8號5樓
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <nav class="footer-nav">
+                            <div class="footer-nav-area">
+                                <h3>產品服務</h3>
+                                <ul>
+                                    <li><a href="charge.html">充電服務</a></li>
+                                    <li><a href="car-wash.html">洗車服務</a></li>
+                                    <li><a href="integration.html">串接架構</a></li>
+                                    <li><a href="serve-map.html">服務地圖</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-nav-area">
+                                <h3>用戶專區</h3>
+                                <ul>
+                                    <li><a href="customer-event.html">活動資訊</a></li>
+                                    <li><a href="customer-faq.html">常見問題</a></li>
+                                    <li><a href="customer-news.html">相關新聞</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-nav-area">
+                                <h3>關於品牌</h3>
+                                <ul>
+                                    <li><a href="about.html">關於我們</a></li>
+                                    <li><a href="contact.html">聯絡我們</a></li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="footer-copyright">
+                        <p>© 2025 Copyright - Smartdesign Technology</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div class="side-button">
+            <svg
+                class="flash-icon"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M6.64515 12.7519L13.443 4.20419C13.7879 3.7705 14.4773 4.13644 14.3114 4.66513L12.7039 9.7871C12.6028 10.1092 12.8434 10.4368 13.181 10.4368H16.9003C17.3295 10.4368 17.5592 10.9421 17.2771 11.2655L9.74714 19.8972C9.38365 20.3139 8.71267 19.9195 8.8999 19.3992L10.7592 14.2324C10.8764 13.9066 10.635 13.5631 10.2887 13.5631H7.03648C6.6179 13.5631 6.38461 13.0795 6.64515 12.7519Z"
+                />
+            </svg>
+            <p>聯絡<br />我們</p>
+        </div>
+        <script src="assets/js/jquery-3.6.0.min.js"></script>
+        <script src="assets/js/lottie.min.js"></script>
+        <script src="assets/js/header.js"></script>
+        <script src="assets/js/charge.js"></script>
+    </body>
+</html>

@@ -1,0 +1,397 @@
+@use "../base/index" as *;
+
+// ==========================================================
+// news-article 元件化樣式
+// 未來新聞文章頁可直接從此檔活用各區塊
+// ==========================================================
+
+// ── 整體區塊 ─────────────────────────────────────────────────
+.news-article-section {
+    padding: getVW(110, "mb") 0 0;
+
+    @include media-breakpoint-up("md") {
+        padding: getVW(160, "pc") 0 0;
+    }
+    @include media-breakpoint-up("lg") {
+        padding: 160px 0 0;
+    }
+}
+
+// ── 文章標頭 ─────────────────────────────────────────────────
+.news-article-header {
+    margin-bottom: getVW(60, "mb");
+
+    @include media-breakpoint-up("md") {
+        margin-bottom: getVW(60, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        margin-bottom: 60px;
+    }
+}
+
+// ── 文章標題 ─────────────────────────────────────────────────
+.news-article-title {
+    font-size: getVW(24, "mb");
+    font-weight: 700;
+    color: $color_black_283764;
+    line-height: 1.4;
+    padding-bottom: getVW(10, "mb");
+    margin-bottom: getVW(16, "mb");
+    border-bottom: getVW(2, "mb") solid $color_blue_006EDC;
+
+    @include media-breakpoint-up("md") {
+        font-size: getVW(48, "pc");
+        line-height: 1.5;
+        padding-bottom: getVW(20, "pc");
+        margin-bottom: getVW(20, "pc");
+        border-bottom: getVW(3, "pc") solid $color_blue_006EDC;
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 48px;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+        border-bottom: 3px solid $color_blue_006EDC;
+    }
+}
+
+// ── meta 列（日期、來源、連結）────────────────────────────────
+.news-article-meta {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: start;
+    line-height: 1.4;
+    font-size: getVW(16, "mb");
+    color: $color_black_283764E5;
+
+    @include media-breakpoint-up("md") {
+        flex-direction: row;
+        gap: getVW(20, "pc");
+        line-height: 1.6;
+        font-size: getVW(24, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 20px;
+        font-size: 24px;
+    }
+}
+
+// ── 日期區塊（calendar-icon + time 的組合）───────────────────
+.news-article-date {
+    display: inline-flex;
+    align-items: center;
+    gap: getVW(6, "mb");
+
+    @include media-breakpoint-up("md") {
+        gap: getVW(8, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 8px;
+    }
+
+    .calendar-icon {
+        flex-shrink: 0;
+        width: getVW(16, "mb");
+        height: getVW(16, "mb");
+
+        @include media-breakpoint-up("md") {
+            width: getVW(20, "pc");
+            height: getVW(20, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 20px;
+            height: 20px;
+        }
+    }
+}
+
+// ── 來源區塊（source 文字 + source 連結的組合）─────────────────
+.news-article-source-block {
+    display: inline-flex;
+    align-items: center;
+    gap: getVW(8, "mb");
+    @include media-breakpoint-up("md") {
+        gap: getVW(12, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 12px;
+    }
+}
+
+.news-article-source-link {
+    display: inline-flex;
+    align-items: center;
+    gap: getVW(4, "mb");
+    color: $color_blue_006EDC;
+    text-decoration: none;
+    opacity: 1;
+    transition: opacity 0.2s;
+
+    @include media-breakpoint-up("md") {
+        gap: getVW(4, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 4px;
+    }
+
+    &:hover {
+        opacity: 0.75;
+    }
+
+    svg {
+        flex-shrink: 0;
+    }
+}
+
+// ── 文章主區塊 ───────────────────────────────────────────────
+.news-article-body {
+    margin: 0 auto;
+
+    @include media-breakpoint-up("md") {
+        max-width: getVW(1200, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        max-width: 1200px;
+    }
+}
+
+// ── 可複用內容模組（figure + heading + text 的組合區塊）────────
+// 直接包含 .news-article-figure / .news-article-heading / .news-article-text
+// 未來可直接搬至其他新聞內頁使用
+.news-article-content-block {
+    margin-bottom: getVW(20, "mb");
+    padding-bottom: getVW(20, "mb");
+    border-bottom: getVW(1, "mb") solid $color_blue_AABEF0;
+    &:last-child {
+        margin-bottom: 0;
+        padding-bottom: 0;
+        border-bottom: none;
+    }
+    @include media-breakpoint-up("md") {
+        margin-bottom: getVW(60, "pc");
+        padding-bottom: getVW(60, "pc");
+        border-bottom: getVW(2, "pc") solid $color_blue_AABEF0;
+    }
+    @include media-breakpoint-up("lg") {
+        margin-bottom: 60px;
+        padding-bottom: 60px;
+    }
+}
+
+// ── 兩欄佈局修飾符 ──────────────────────────────────────────────
+.news-article-content-block--2col {
+    display: flex;
+    flex-direction: column;
+    gap: getVW(20, "mb");
+
+    @include media-breakpoint-up("md") {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: getVW(40, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 40px;
+    }
+}
+
+.news-article-col-media {
+    overflow: hidden;
+    width: 100%;
+
+    @include media-breakpoint-up("md") {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    // 兩欄模式下圖片不需要底部 margin
+    .news-article-figure {
+        margin-bottom: 0;
+    }
+}
+
+.news-article-col-text {
+    width: 100%;
+
+    @include media-breakpoint-up("md") {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+
+// ── 文章內圖片 ───────────────────────────────────────────────
+.news-article-figure {
+    position: relative;
+    margin: 0 0 getVW(20, "mb");
+    border-radius: getVW(10, "mb");
+    overflow: hidden;
+
+    @include media-breakpoint-up("md") {
+        margin-bottom: getVW(40, "pc");
+        border-radius: getVW(20, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        margin-bottom: 40px;
+        border-radius: 20px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+}
+
+// ── 圖片說明（漸層 overlay，疊在圖片底部）────────────────────
+.news-article-figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: getVW(20, "mb") getVW(12, "mb") getVW(14, "mb");
+    font-size: getVW(12, "mb");
+    color: $color_white_FFF;
+    line-height: 1.4;
+    background: linear-gradient(180deg, rgba(0, 30, 60, 0) 0%, #001e3c 80%);
+    background-blend-mode: multiply;
+
+    @include media-breakpoint-up("md") {
+        padding: getVW(80, "pc") getVW(50, "pc") getVW(40, "pc");
+        line-height: 1.6;
+        font-size: getVW(16, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        padding: 80px 50px 40px;
+        font-size: 16px;
+    }
+}
+
+// ── 區塊標題 h2 ──────────────────────────────────────────────
+.news-article-heading {
+    font-size: getVW(22, "mb");
+    font-weight: bold;
+    color: $color_black_001E3C;
+    line-height: 1.4;
+    margin-bottom: getVW(10, "mb");
+
+    @include media-breakpoint-up("md") {
+        font-size: getVW(32, "pc");
+        line-height: 1.6;
+        margin-bottom: getVW(20, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+}
+
+// ── 文章段落 ─────────────────────────────────────────────────
+.news-article-text {
+    font-size: getVW(16, "mb");
+    line-height: 1.4;
+    color: $color_black_001E3C;
+    @include media-breakpoint-up("md") {
+        font-size: getVW(24, "pc");
+        line-height: 1.6;
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 24px;
+    }
+}
+// ── 輪播（文章頁內局部覆寫）───────────────────────────────────────
+.news-article-swiper {
+    margin-bottom: getVW(20, "mb");
+
+    // 覆寫 _swiper.scss 的大 padding，只保留底部空間給按鈕列
+    padding: 0 0 getVW(44, "mb") !important;
+
+    @include media-breakpoint-up("md") {
+        margin-bottom: getVW(20, "pc");
+        padding: 0 0 getVW(80, "pc") !important;
+    }
+    @include media-breakpoint-up("lg") {
+        margin-bottom: 20px;
+        padding: 0 0 80px !important;
+    }
+
+    .swiper-slide {
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    }
+
+    // slide 內的 figure 不需要底部 margin
+    .news-article-figure {
+        margin-bottom: 0;
+    }
+}
+// ── 返回按鈕區域 ─────────────────────────────────────────────
+.news-article-actions {
+    display: flex;
+    justify-content: center;
+    padding-top: getVW(12, "mb");
+
+    @include media-breakpoint-up("md") {
+        padding-top: getVW(40, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        padding-top: 40px;
+    }
+}
+// ── 上下篇導覽 ─────────────────────────────────────────────────
+.news-article-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: getVW(40, "mb");
+    padding-top: getVW(20, "mb");
+
+    @include media-breakpoint-up("md") {
+        gap: getVW(40, "pc");
+        padding-top: getVW(60, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 40px;
+        padding-top: 60px;
+    }
+}
+
+.news-article-pagination-prev,
+.news-article-pagination-next {
+    display: flex;
+    align-items: center;
+    gap: getVW(4, "mb");
+    padding: getVW(8, "mb");
+    font-size: getVW(16, "mb");
+    font-weight: 500;
+    color: $color_blue_006EDC;
+    text-decoration: none;
+    transition: color 0.2s;
+    @include media-breakpoint-up("md") {
+        padding: getVW(12, "pc");
+        gap: getVW(10, "pc");
+        font-size: getVW(24, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        padding: 12px;
+        gap: 10px;
+        font-size: 24px;
+    }
+    svg {
+        flex-shrink: 0;
+        width: getVW(20, "mb");
+        height: getVW(20, "mb");
+        stroke: currentColor;
+        @include media-breakpoint-up("md") {
+            width: getVW(24, "pc");
+            height: getVW(24, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 24px;
+            height: 24px;
+        }
+    }
+}

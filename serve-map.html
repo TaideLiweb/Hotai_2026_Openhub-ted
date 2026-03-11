@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="src/css/serve-map.css" />
+    </head>
+    <body class="body-bg-image-floor-1">
+        <header class="header">
+            <div class="header-content">
+                <a class="header-logo" href="index.html">
+                    <img
+                        class="header-logo-img"
+                        src="assets/images/common/logo_openhub.png"
+                        alt="openHub"
+                    />
+                    <span class="header-logo-text">全方位出行漫遊</span>
+                </a>
+                <button type="button" class="header-hamburger">
+                    <span></span>
+                </button>
+                <nav class="header-nav">
+                    <ul>
+                        <li>
+                            <a class="header-nav-link" href="charge.html">充電</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="car-wash.html">洗車</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="integration.html">串接架構</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link active" href="serve-map.html">服務地圖</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link header-more-link" href="#"
+                                >用戶專區
+                                <svg
+                                    class="arrow-down-icon"
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M5 8.75958L10.5481 14.6159C11.3369 15.4486 12.663 15.4486 13.4519 14.6159L19 8.75958"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                    />
+                                </svg>
+                            </a>
+                            <ul>
+                                <li>
+                                    <a class="header-nav-link" href="customer-event.html"
+                                        >活動資訊</a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="header-nav-link" href="customer-faq.html">常見問題</a>
+                                </li>
+                                <li>
+                                    <a class="header-nav-link" href="customer-news.html"
+                                        >相關新聞</a
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="about.html">關於我們</a>
+                        </li>
+                        <li>
+                            <a class="header-nav-link" href="contact.html">聯絡我們</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <nav class="mobile-nav">
+            <svg
+                class="close-icon"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <rect
+                    x="6.87354"
+                    y="5.81281"
+                    width="16"
+                    height="1.5"
+                    rx="0.75"
+                    transform="rotate(45 6.87354 5.81281)"
+                />
+                <rect
+                    x="5.81299"
+                    y="17.1265"
+                    width="16"
+                    height="1.5"
+                    rx="0.75"
+                    transform="rotate(-45 5.81299 17.1265)"
+                />
+            </svg>
+            <ul>
+                <li>
+                    <a class="mobile-nav-link" href="charge.html">充電</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="car-wash.html">洗車</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="integration.html">串接架構</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link active" href="serve-map.html">服務地圖</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link mobile-more-link" href="#"
+                        >用戶專區
+                        <svg
+                            class="arrow-down-icon"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M5 8.75958L10.5481 14.6159C11.3369 15.4486 12.663 15.4486 13.4519 14.6159L19 8.75958"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                            />
+                        </svg>
+                    </a>
+                    <ul>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-event.html">活動資訊</a>
+                        </li>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-faq.html">常見問題</a>
+                        </li>
+                        <li>
+                            <a class="mobile-nav-link" href="customer-news.html">相關新聞</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="about.html">關於我們</a>
+                </li>
+                <li>
+                    <a class="mobile-nav-link" href="contact.html">聯絡我們</a>
+                </li>
+            </ul>
+        </nav>
+        <main>
+            <section class="serve-map-section">
+                <div class="container">
+                    <div class="map-toolbar">
+                        <!-- Switch -->
+                        <div class="map-switch">
+                            <div class="map-switch-indicator"></div>
+                            <button class="map-switch-btn active" data-target="charge">
+                                充電地圖
+                            </button>
+                            <button class="map-switch-btn" data-target="carwash">洗車地圖</button>
+                        </div>
+
+                        <!-- 搜尋框 -->
+                        <div class="map-toolbar-search">
+                            <input
+                                type="text"
+                                class="map-toolbar-input"
+                                placeholder="搜尋站點名稱"
+                            />
+                            <button type="button" class="map-toolbar-search-btn">
+                                <!-- 這是搜尋 icon -->
+                                <svg
+                                    class="search-icon"
+                                    width="18"
+                                    height="18"
+                                    viewBox="0 0 18 18"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M12.5 11H11.71L11.43 10.73C12.41 9.59 13 8.11 13 6.5C13 2.91 10.09 0 6.5 0C2.91 0 0 2.91 0 6.5C0 10.09 2.91 13 6.5 13C8.11 13 9.59 12.41 10.73 11.43L11 11.71V12.5L16 17.49L17.49 16L12.5 11ZM6.5 11C4.01 11 2 8.99 2 6.5C2 4.01 4.01 2 6.5 2C8.99 2 11 4.01 11 6.5C11 8.99 8.99 11 6.5 11Z"
+                                        fill="#283764"
+                                        fill-opacity="0.9"
+                                    />
+                                </svg>
+                            </button>
+                        </div>
+
+                        <!-- 下拉選單：選擇營運商 -->
+                        <div class="map-toolbar-select">
+                            <div class="custom-select">
+                                <button type="button" class="custom-select-trigger">
+                                    <span class="custom-select-value is-placeholder"
+                                        >選擇營運商</span
+                                    >
+                                    <svg
+                                        class="arrow-down-icon"
+                                        width="24"
+                                        height="24"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M5 8.75958L10.5481 14.6159C11.3369 15.4486 12.663 15.4486 13.4519 14.6159L19 8.75958"
+                                            stroke="#283764"
+                                            stroke-width="1.5"
+                                            stroke-linecap="round"
+                                        />
+                                    </svg>
+                                </button>
+                                <div class="custom-select-dropdown">
+                                    <ul class="custom-select-options">
+                                        <li class="custom-select-option" data-value="tesla">
+                                            TESLA
+                                        </li>
+                                        <li class="custom-select-option" data-value="evalue">
+                                            EVALUE
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="map-toolbar-select">
+                            <div class="custom-select">
+                                <button type="button" class="custom-select-trigger">
+                                    <span class="custom-select-value is-placeholder">選擇區域</span>
+                                    <svg
+                                        class="arrow-down-icon"
+                                        width="24"
+                                        height="24"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M5 8.75958L10.5481 14.6159C11.3369 15.4486 12.663 15.4486 13.4519 14.6159L19 8.75958"
+                                            stroke="#283764"
+                                            stroke-width="1.5"
+                                            stroke-linecap="round"
+                                        />
+                                    </svg>
+                                </button>
+                                <div class="custom-select-dropdown">
+                                    <ul class="custom-select-options">
+                                        <li class="custom-select-option" data-value="north">
+                                            北部
+                                        </li>
+                                        <li class="custom-select-option" data-value="central">
+                                            中部
+                                        </li>
+                                        <li class="custom-select-option" data-value="south">
+                                            南部
+                                        </li>
+                                        <li class="custom-select-option" data-value="east">東部</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-content" id="map-charge">
+                        <div class="map-body">
+                            <!-- 地圖 -->
+                            <div class="map-view">
+                                <!-- 浮動按鈕 (手機版) -->
+                                <button
+                                    type="button"
+                                    class="map-list-float-btn"
+                                    data-drawer="map-list-charge"
+                                >
+                                    總覽列表
+                                    <svg
+                                        class="menu-icon"
+                                        width="14"
+                                        height="14"
+                                        viewBox="0 0 14 14"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M0 11.25C0 11.6625 0.3375 12 0.75 12H4.5V10.5H0.75C0.3375 10.5 0 10.8375 0 11.25ZM0 2.25C0 2.6625 0.3375 3 0.75 3L7.5 3L7.5 1.5L0.75 1.5C0.3375 1.5 0 1.8375 0 2.25ZM7.5 12.75V12H12.75C13.1625 12 13.5 11.6625 13.5 11.25C13.5 10.8375 13.1625 10.5 12.75 10.5H7.5V9.75C7.5 9.3375 7.1625 9 6.75 9C6.3375 9 6 9.3375 6 9.75V12.75C6 13.1625 6.3375 13.5 6.75 13.5C7.1625 13.5 7.5 13.1625 7.5 12.75ZM3 5.25V6L0.75 6C0.3375 6 0 6.3375 0 6.75C0 7.1625 0.3375 7.5 0.75 7.5L3 7.5V8.25C3 8.6625 3.3375 9 3.75 9C4.1625 9 4.5 8.6625 4.5 8.25V5.25C4.5 4.8375 4.1625 4.5 3.75 4.5C3.3375 4.5 3 4.8375 3 5.25ZM13.5 6.75C13.5 6.3375 13.1625 6 12.75 6L6 6V7.5L12.75 7.5C13.1625 7.5 13.5 7.1625 13.5 6.75ZM9.75 4.5C10.1625 4.5 10.5 4.1625 10.5 3.75V3L12.75 3C13.1625 3 13.5 2.6625 13.5 2.25C13.5 1.8375 13.1625 1.5 12.75 1.5L10.5 1.5V0.75C10.5 0.3375 10.1625 0 9.75 0C9.3375 0 9 0.3375 9 0.75V3.75C9 4.1625 9.3375 4.5 9.75 4.5Z"
+                                            fill="currentColor"
+                                        />
+                                    </svg>
+                                </button>
+                                <img src="assets/images/servemap/map.png" alt="充電地圖" />
+                                <!-- 地圖地標 -->
+                                <div class="map-pins">
+                                    <div class="map-pin" style="top: 28%; left: 20%">
+                                        <div class="map-pin-body">
+                                            <span class="map-pin-label">3</span>
+                                        </div>
+                                    </div>
+                                    <div class="map-pin" style="top: 58%; left: 26%">
+                                        <div class="map-pin-body">
+                                            <span class="map-pin-label">5</span>
+                                        </div>
+                                    </div>
+                                    <div class="map-pin" style="top: 44%; left: 67%">
+                                        <div class="map-pin-body">
+                                            <span class="map-pin-label">10</span>
+                                        </div>
+                                    </div>
+                                    <div class="map-pin active" style="top: 22%; left: 52%">
+                                        <div class="map-pin-body">
+                                            <span class="map-pin-label">7</span>
+                                        </div>
+                                    </div>
+                                    <div class="map-pin" style="top: 68%; left: 48%">
+                                        <div class="map-pin-body">
+                                            <span class="map-pin-label">12</span>
+                                        </div>
+                                    </div>
+                                    <div class="map-pin" style="top: 35%; left: 82%">
+                                        <div class="map-pin-body">
+                                            <span class="map-pin-label">4</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 列表 -->
+                            <aside class="map-list" id="map-list-charge">
+                                <div class="map-list-topbar">
+                                    <p class="map-list-count"><strong>126</strong> 個充電服務站</p>
+                                    <button type="button" class="map-list-close">
+                                        <svg
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <rect
+                                                x="6.87"
+                                                y="5.81"
+                                                width="16"
+                                                height="1.5"
+                                                rx="0.75"
+                                                transform="rotate(45 6.87 5.81)"
+                                                fill="currentColor"
+                                            />
+                                            <rect
+                                                x="5.81"
+                                                y="17.13"
+                                                width="16"
+                                                height="1.5"
+                                                rx="0.75"
+                                                transform="rotate(-45 5.81 17.13)"
+                                                fill="currentColor"
+                                            />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <ul class="map-list-items">
+                                    <li class="map-list-item">
+                                        <h3 class="map-list-item-name">
+                                            TESLA臺北 - 士林福林超充站
+                                        </h3>
+                                        <div class="map-list-item-meta">
+                                            <span class="map-list-status open">營業中</span>
+                                            <span class="map-list-item-hours"
+                                                >營業時間 10:00-22:00</span
+                                            >
+                                        </div>
+                                        <p class="map-list-item-addr">
+                                            新北市新莊區新北大道3段5號20樓之1
+                                        </p>
+                                    </li>
+                                    <li class="map-list-item">
+                                        <h3 class="map-list-item-name">EVALUE - 士林福林超充站</h3>
+                                        <div class="map-list-item-meta">
+                                            <span class="map-list-status soon">即將打烊</span>
+                                            <span class="map-list-item-hours"
+                                                >營業時間 10:00-22:00</span
+                                            >
+                                        </div>
+                                        <p class="map-list-item-addr">
+                                            新北市新莊區新北大道3段5號20樓之1
+                                        </p>
+                                    </li>
+                                    <li class="map-list-item">
+                                        <h3 class="map-list-item-name">
+                                            TESLA臺北 - 士林福林超充站
+                                        </h3>
+                                        <div class="map-list-item-meta">
+                                            <span class="map-list-status closed">休息中</span>
+                                            <span class="map-list-item-hours"
+                                                >營業時間 10:00-22:00</span
+                                            >
+                                        </div>
+                                        <p class="map-list-item-addr">
+                                            新北市新莊區新北大道3段5號20樓之1
+                                        </p>
+                                    </li>
+                                    <li class="map-list-item">
+                                        <h3 class="map-list-item-name">
+                                            TESLA臺北 - 士林福林超充站
+                                        </h3>
+                                        <div class="map-list-item-meta">
+                                            <span class="map-list-status open">營業中</span>
+                                            <span class="map-list-item-hours"
+                                                >營業時間 10:00-22:00</span
+                                            >
+                                        </div>
+                                        <p class="map-list-item-addr">
+                                            新北市新莊區新北大道3段5號20樓之1
+                                        </p>
+                                    </li>
+                                </ul>
+                            </aside>
+                        </div>
+                    </div>
+                    <div class="map-content hidden" id="map-carwash">
+                        <div class="map-body">
+                            <div class="map-view">
+                                <button
+                                    type="button"
+                                    class="map-list-float-btn"
+                                    data-drawer="map-list-carwash"
+                                >
+                                    <svg
+                                        width="14"
+                                        height="14"
+                                        viewBox="0 0 14 14"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M0 11.25C0 11.6625 0.3375 12 0.75 12H4.5V10.5H0.75C0.3375 10.5 0 10.8375 0 11.25ZM0 2.25C0 2.6625 0.3375 3 0.75 3L7.5 3L7.5 1.5L0.75 1.5C0.3375 1.5 0 1.8375 0 2.25ZM7.5 12.75V12H12.75C13.1625 12 13.5 11.6625 13.5 11.25C13.5 10.8375 13.1625 10.5 12.75 10.5H7.5V9.75C7.5 9.3375 7.1625 9 6.75 9C6.3375 9 6 9.3375 6 9.75V12.75C6 13.1625 6.3375 13.5 6.75 13.5C7.1625 13.5 7.5 13.1625 7.5 12.75ZM3 5.25V6L0.75 6C0.3375 6 0 6.3375 0 6.75C0 7.1625 0.3375 7.5 0.75 7.5L3 7.5V8.25C3 8.6625 3.3375 9 3.75 9C4.1625 9 4.5 8.6625 4.5 8.25V5.25C4.5 4.8375 4.1625 4.5 3.75 4.5C3.3375 4.5 3 4.8375 3 5.25ZM13.5 6.75C13.5 6.3375 13.1625 6 12.75 6L6 6V7.5L12.75 7.5C13.1625 7.5 13.5 7.1625 13.5 6.75ZM9.75 4.5C10.1625 4.5 10.5 4.1625 10.5 3.75V3L12.75 3C13.1625 3 13.5 2.6625 13.5 2.25C13.5 1.8375 13.1625 1.5 12.75 1.5L10.5 1.5V0.75C10.5 0.3375 10.1625 0 9.75 0C9.3375 0 9 0.3375 9 0.75V3.75C9 4.1625 9.3375 4.5 9.75 4.5Z"
+                                            fill="currentColor"
+                                        />
+                                    </svg>
+                                    總覽列表
+                                </button>
+                                <img src="assets/images/servemap/map.png" alt="洗車地圖" />
+                                <!-- 地圖地標 -->
+                                <div class="map-pins">
+                                    <div class="map-pin" style="top: 32%; left: 35%">
+                                        <div class="map-pin-body">
+                                            <span class="map-pin-label">8</span>
+                                        </div>
+                                    </div>
+                                    <div class="map-pin" style="top: 55%; left: 60%">
+                                        <div class="map-pin-body">
+                                            <span class="map-pin-label">6</span>
+                                        </div>
+                                    </div>
+                                    <div class="map-pin" style="top: 20%; left: 70%">
+                                        <div class="map-pin-body">
+                                            <span class="map-pin-label">11</span>
+                                        </div>
+                                    </div>
+                                    <div class="map-pin" style="top: 65%; left: 22%">
+                                        <div class="map-pin-body">
+                                            <span class="map-pin-label">3</span>
+                                        </div>
+                                    </div>
+                                    <div class="map-pin" style="top: 42%; left: 48%">
+                                        <div class="map-pin-body">
+                                            <span class="map-pin-label">9</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <aside class="map-list" id="map-list-carwash">
+                                <div class="map-list-topbar">
+                                    <p class="map-list-count"><strong>48</strong> 個洗車服務站</p>
+                                    <button type="button" class="map-list-close">
+                                        <svg
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <rect
+                                                x="6.87"
+                                                y="5.81"
+                                                width="16"
+                                                height="1.5"
+                                                rx="0.75"
+                                                transform="rotate(45 6.87 5.81)"
+                                                fill="currentColor"
+                                            />
+                                            <rect
+                                                x="5.81"
+                                                y="17.13"
+                                                width="16"
+                                                height="1.5"
+                                                rx="0.75"
+                                                transform="rotate(-45 5.81 17.13)"
+                                                fill="currentColor"
+                                            />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <ul class="map-list-items">
+                                    <li class="map-list-item">
+                                        <h3 class="map-list-item-name">洗車站 - 示範站</h3>
+                                        <div class="map-list-item-meta">
+                                            <span class="map-list-status open">營業中</span>
+                                            <span class="map-list-item-hours"
+                                                >營業時間 09:00-21:00</span
+                                            >
+                                        </div>
+                                        <p class="map-list-item-addr">台北市中山區範例路100號</p>
+                                    </li>
+                                </ul>
+                            </aside>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="serve-map-section-1">
+                <div class="container">
+                    <div class="content">
+                        <article class="article-item">
+                            <picture class="article-bg">
+                                <source
+                                    media="(min-width: 768px)"
+                                    srcset="assets/images/integration/integration_action_bg-lg.webp"
+                                />
+                                <img
+                                    width="100%"
+                                    src="assets/images/integration/integration_action_bg-xs.webp"
+                                    alt="integration_img"
+                                />
+                            </picture>
+                            <div class="article-description">
+                                <h2 class="article-title">
+                                    合作業者持續加入中<br />為車主打造全方位出行服務
+                                </h2>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-wrapper">
+                    <div class="footer-logo">
+                        <h2><img src="assets/images/common/logo_openhub.png" alt="openHub" /></h2>
+                    </div>
+                    <div class="footer-content">
+                        <div class="footer-info">
+                            <div class="footer-info-area">
+                                <h3>車主客服</h3>
+                                <ul>
+                                    <li>
+                                        <svg
+                                            class="phone-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M19.2217 15.2682L16.6817 14.9782C16.0717 14.9082 15.4717 15.1182 15.0417 15.5482L13.2017 17.3882C10.3717 15.9482 8.05174 13.6382 6.61174 10.7982L8.46174 8.94819C8.89174 8.51819 9.10174 7.91819 9.03174 7.30819L8.74174 4.78819C8.62174 3.77819 7.77174 3.01819 6.75174 3.01819H5.02174C3.89174 3.01819 2.95174 3.95819 3.02174 5.08819C3.55174 13.6282 10.3817 20.4482 18.9117 20.9782C20.0417 21.0482 20.9817 20.1082 20.9817 18.9782V17.2482C20.9917 16.2382 20.2317 15.3882 19.2217 15.2682Z"
+                                            />
+                                        </svg>
+                                        客服專線 03-328-1907
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="clock-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2ZM15.55 15.8L11.47 13.29C11.17 13.11 10.99 12.79 10.99 12.44V7.75C11 7.34 11.34 7 11.75 7C12.16 7 12.5 7.34 12.5 7.75V12.2L16.34 14.51C16.7 14.73 16.82 15.2 16.6 15.56C16.38 15.91 15.91 16.02 15.55 15.8Z"
+                                                fill="#001E3C"
+                                            />
+                                        </svg>
+                                        周一至周五 09:00~18:00（國定假日除外）
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="footer-info-area">
+                                <h3>業務洽詢</h3>
+                                <ul>
+                                    <li>
+                                        <svg
+                                            class="phone-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M19.2217 15.2682L16.6817 14.9782C16.0717 14.9082 15.4717 15.1182 15.0417 15.5482L13.2017 17.3882C10.3717 15.9482 8.05174 13.6382 6.61174 10.7982L8.46174 8.94819C8.89174 8.51819 9.10174 7.91819 9.03174 7.30819L8.74174 4.78819C8.62174 3.77819 7.77174 3.01819 6.75174 3.01819H5.02174C3.89174 3.01819 2.95174 3.95819 3.02174 5.08819C3.55174 13.6282 10.3817 20.4482 18.9117 20.9782C20.0417 21.0482 20.9817 20.1082 20.9817 18.9782V17.2482C20.9917 16.2382 20.2317 15.3882 19.2217 15.2682Z"
+                                            />
+                                        </svg>
+                                        03-318-7722 # 2282
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="mail-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM19.6 8.25L13.06 12.34C12.41 12.75 11.59 12.75 10.94 12.34L4.4 8.25C4.15 8.09 4 7.82 4 7.53C4 6.86 4.73 6.46 5.3 6.81L12 11L18.7 6.81C19.27 6.46 20 6.86 20 7.53C20 7.82 19.85 8.09 19.6 8.25Z"
+                                            />
+                                        </svg>
+                                        sales@openhub.com.tw
+                                    </li>
+                                    <li>
+                                        <svg
+                                            class="location-icon"
+                                            width="24"
+                                            height="24"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                        >
+                                            <path
+                                                d="M12 2.16125C7.8 2.16125 4 5.38125 4 10.3613C4 13.5413 6.45 17.2813 11.34 21.5913C11.72 21.9213 12.29 21.9213 12.67 21.5913C17.55 17.2813 20 13.5413 20 10.3613C20 5.38125 16.2 2.16125 12 2.16125ZM12 12.1613C10.9 12.1613 10 11.2613 10 10.1613C10 9.06125 10.9 8.16125 12 8.16125C13.1 8.16125 14 9.06125 14 10.1613C14 11.2613 13.1 12.1613 12 12.1613Z"
+                                                fill="#001E3C"
+                                            />
+                                        </svg>
+                                        桃園市龜山區復興三路8號5樓
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <nav class="footer-nav">
+                            <div class="footer-nav-area">
+                                <h3>產品服務</h3>
+                                <ul>
+                                    <li><a href="charge.html">充電服務</a></li>
+                                    <li><a href="car-wash.html">洗車服務</a></li>
+                                    <li><a href="integration.html">串接架構</a></li>
+                                    <li><a href="serve-map.html">服務地圖</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-nav-area">
+                                <h3>用戶專區</h3>
+                                <ul>
+                                    <li><a href="customer-event.html">活動資訊</a></li>
+                                    <li><a href="customer-faq.html">常見問題</a></li>
+                                    <li><a href="customer-news.html">相關新聞</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-nav-area">
+                                <h3>關於品牌</h3>
+                                <ul>
+                                    <li><a href="about.html">關於我們</a></li>
+                                    <li><a href="contact.html">聯絡我們</a></li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="footer-copyright">
+                        <p>© 2025 Copyright - Smartdesign Technology</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div class="side-button">
+            <svg
+                class="flash-icon"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+                <path
+                    d="M6.64515 12.7519L13.443 4.20419C13.7879 3.7705 14.4773 4.13644 14.3114 4.66513L12.7039 9.7871C12.6028 10.1092 12.8434 10.4368 13.181 10.4368H16.9003C17.3295 10.4368 17.5592 10.9421 17.2771 11.2655L9.74714 19.8972C9.38365 20.3139 8.71267 19.9195 8.8999 19.3992L10.7592 14.2324C10.8764 13.9066 10.635 13.5631 10.2887 13.5631H7.03648C6.6179 13.5631 6.38461 13.0795 6.64515 12.7519Z"
+                />
+            </svg>
+            <p>聯絡<br />我們</p>
+        </div>
+        <script src="assets/js/jquery-3.6.0.min.js"></script>
+        <script src="assets/js/header.js"></script>
+        <script src="assets/js/serve-map.js"></script>
+    </body>
+</html>

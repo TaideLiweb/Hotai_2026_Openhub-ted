@@ -1,0 +1,304 @@
+@use "../base/index" as *;
+
+.faq-hero-section {
+    height: getVW(175, "mb");
+    @include media-breakpoint-up("md") {
+        height: getVW(365, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        height: 365px;
+    }
+    .hero-title {
+        text-align: center;
+        font-size: getVW(32, "mb");
+        @include media-breakpoint-up("md") {
+            font-size: getVW(72, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 72px;
+        }
+    }
+}
+
+// ── 區塊 ─────────────────────────────────────────────────────
+.faq-section {
+    padding: getVW(32, "mb") 0 0;
+
+    @include media-breakpoint-up("md") {
+        padding: getVW(48, "pc") 0 0;
+    }
+    @include media-breakpoint-up("lg") {
+        padding: 48px 0 0;
+    }
+    .container {
+        padding: 0;
+        width: 100%;
+    }
+}
+
+// ── 內容卡片 ─────────────────────────────────────────────────
+.faq-content-card {
+    padding: getVW(40, "mb") getVW(20, "mb") getVW(40, "mb");
+    background: #ffffffcc;
+    backdrop-filter: blur(54px);
+    border-radius: getVW(40, "mb") getVW(40, "mb") 0 0;
+
+    @include media-breakpoint-up("md") {
+        padding: getVW(60, "pc") 0 0;
+        border-radius: getVW(100, "pc") getVW(100, "pc") 0 0;
+    }
+    @include media-breakpoint-up("lg") {
+        padding: 60px 0 0;
+        border-radius: 100px 100px 0 0;
+    }
+}
+
+// ── Switch ────────────────────────────────────────────────────
+.faq-switch-wrap {
+    display: flex;
+    justify-content: center;
+
+    @include media-breakpoint-up("md") {
+    }
+    @include media-breakpoint-up("lg") {
+    }
+}
+
+.faq-switch {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    background: $color_gray_DCE6FF;
+    border-radius: 9999px;
+    box-shadow:
+        20px 20px 34px 0px #c8ddf166,
+        -10px -6px 34px 0px #c8ddf126;
+
+    .faq-switch-indicator {
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        height: 100%;
+        border-radius: 100px;
+        background: $color_blue_006EDC;
+        transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        pointer-events: none;
+        will-change: transform;
+    }
+
+    .faq-switch-btn {
+        position: relative;
+        z-index: 1;
+        padding: getVW(12, "mb") getVW(10, "mb");
+        border-radius: 100px;
+        border: none;
+        background: transparent;
+        color: $color_black_283764;
+        font-size: getVW(16, "mb");
+        line-height: 1.4;
+        cursor: pointer;
+        transition: color 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        white-space: nowrap;
+        user-select: none;
+
+        &.active {
+            color: $color_white_FFF;
+        }
+
+        &:not(.active):hover {
+            color: $color_blue_006EDC;
+        }
+
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            padding: getVW(12, "pc") getVW(72, "pc");
+            font-size: getVW(24, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            padding: 12px 72px;
+            font-size: 24px;
+        }
+    }
+}
+
+// ── Panel 切換狀態 ────────────────────────────────────────────
+// 非作用中的 panel，由 customer-faq.js 切換 is-hidden
+.faq-panel.is-hidden {
+    display: none;
+}
+
+// ── 分組容器 ──────────────────────────────────────────────────
+.faq-group {
+    padding: getVW(20, "mb") 0;
+    @include media-breakpoint-up("md") {
+        width: getVW(1440, "pc");
+        padding: getVW(40, "pc") 0;
+        margin: 0 auto;
+    }
+    @include media-breakpoint-up("lg") {
+        width: 1440px;
+        padding: 40px 0;
+    }
+}
+
+// ── 分組標題 ──────────────────────────────────────────────────
+.faq-group-title {
+    font-size: getVW(28, "mb");
+    font-weight: 700;
+    color: $color_black_283764;
+    margin-top: 0;
+    margin-bottom: getVW(20, "mb");
+
+    @include media-breakpoint-up("md") {
+        font-size: getVW(52, "pc");
+        margin-bottom: getVW(20, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        font-size: 52px;
+        margin-bottom: 20px;
+    }
+}
+
+// ── 手風琴清單 ────────────────────────────────────────────────
+.faq-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.faq-item {
+    margin-bottom: getVW(20, "mb");
+    border-radius: getVW(12, "mb");
+    overflow: hidden;
+    box-shadow: 0px 0px 6px 0px #3c41551a;
+
+    @include media-breakpoint-up("md") {
+        margin-bottom: getVW(20, "pc");
+        border-radius: getVW(12, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        margin-bottom: 20px;
+        border-radius: 12px;
+    }
+    &:last-child {
+        margin-bottom: 0;
+    }
+}
+
+.faq-question {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: getVW(8, "mb");
+    padding: getVW(8, "mb");
+    background: $color_gray_DCE6FF;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    @include media-breakpoint-up("md") {
+        gap: getVW(10, "pc");
+        padding: getVW(12, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .faq-q-icon {
+        width: getVW(24, "mb");
+        height: getVW(24, "mb");
+        flex-shrink: 0;
+        @include media-breakpoint-up("md") {
+            width: getVW(32, "pc");
+            height: getVW(32, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 32px;
+            height: 32px;
+        }
+    }
+
+    span {
+        flex: 1;
+        font-size: getVW(18, "mb");
+        font-weight: bold;
+        color: $color_black_001E3C;
+        line-height: 1.4;
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            font-size: getVW(32, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 32px;
+        }
+    }
+
+    .faq-arrow {
+        flex-shrink: 0;
+        width: getVW(24, "mb");
+        height: getVW(24, "mb");
+        stroke: $color_black_001E3C;
+        transition: transform 0.3s ease;
+        @include media-breakpoint-up("md") {
+            width: getVW(30, "pc");
+            height: getVW(30, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 30px;
+            height: 30px;
+        }
+    }
+}
+
+.faq-item.is-open .faq-arrow {
+    transform: rotate(180deg);
+}
+
+// ── 答案區 ────────────────────────────────────────────────────
+.faq-answer {
+    display: none;
+    align-items: flex-start;
+    gap: getVW(8, "mb");
+    padding: getVW(8, "mb");
+    background-color: $color_white_FFF;
+
+    @include media-breakpoint-up("md") {
+        gap: getVW(8, "pc");
+        padding: getVW(12, "pc");
+    }
+    @include media-breakpoint-up("lg") {
+        gap: 8px;
+        padding: 12px;
+    }
+    .faq-a-icon {
+        width: getVW(24, "mb");
+        height: getVW(24, "mb");
+        flex-shrink: 0;
+        @include media-breakpoint-up("md") {
+            width: getVW(32, "pc");
+            height: getVW(32, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            width: 32px;
+            height: 32px;
+        }
+    }
+
+    p {
+        flex: 1;
+        font-size: getVW(16, "mb");
+        color: $color_black_001E3C;
+        line-height: 1.4;
+        @include media-breakpoint-up("md") {
+            line-height: 1.6;
+            font-size: getVW(22, "pc");
+        }
+        @include media-breakpoint-up("lg") {
+            font-size: 22px;
+        }
+    }
+}
+
+.faq-item.is-open .faq-answer {
+    display: flex;
+}

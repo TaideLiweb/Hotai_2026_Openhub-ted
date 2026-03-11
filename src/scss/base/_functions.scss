@@ -1,0 +1,39 @@
+$desktopWidth: 1800;
+$mobileWidth: 375;
+
+
+//取得vw
+@function getVW($value, $device, $customWidth: 0) {
+  @if ($device == 'mb') {
+    @return calc($value / $mobileWidth * 100vw);
+  } @else if ($device == 'table') {
+    @return calc($value / $tableWidth * 100vw);
+  } @else if ($device == 'lg') {
+    @return calc($value / $lgWidth * 100vw);
+  } @else if ($device == 'pc') {
+    @return calc($value / $desktopWidth * 100vw);
+  } @else if ($device == 'custom') {
+    @return calc($value / $customWidth * 100vw);
+  }
+}
+/**
+ * 轉換字型大小Rem
+ */
+@function fzRem($size) {
+  @return calc($size / 16 * 1rem);
+}
+
+@function gradients($color, $deg, $type) {
+  $myColors: map-get($gradients, $color);
+  @if ($type == 'A') {
+    @return linear-gradient($deg, nth($myColors, 1) 0%, #1530a300 100%);
+  } @else if($type == 'B') {
+    @return linear-gradient($deg, nth($myColors, 2) 0%, #1530a300 100%);
+  } @else {
+    @return linear-gradient($deg, nth($myColors, 1) 0%, nth($myColors, 2) 100%);
+  }
+}
+
+@function getSize($min, $max) {
+  @return calc($min * 1px + ($max - $min) * ((100vw - 375px) / (1600 - 375)));
+}
